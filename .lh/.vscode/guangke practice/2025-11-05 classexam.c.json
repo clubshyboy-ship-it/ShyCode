@@ -1,0 +1,22 @@
+{
+    "sourceFile": ".vscode/guangke practice/2025-11-05 classexam.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1762314320076,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1762315216128,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,11 +6,20 @@\n     printf(\"INPUT THREE INTEGERS:\\n\");\r\n     scanf(\"%d%d%d\",&a,&b,&c);\r\n \r\n     // 1. 找出最大值 st\r\n-    st = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);\r\n+    st = (a > b) ?\r\n+            ((a > c) ? \r\n+            a \r\n+            : c\r\n+            ) \r\n+     \r\n+            : ((b > c) ? \r\n+            b \r\n+            : c\r\n+        );\r\n     // 2. 找出最小值 rd\r\n-    rd = (a < b) ? ((a < c) ? a : c) : ((b < c) ? b : c);\r\n+    rd = (a < b) ? ((a < c) ? a        :        c)                :                 ((b < c) ? b         :        c);\r\n     // 3. 中间值 = 三数之和 - 最大值 - 最小值\r\n     nd = a + b + c - st - rd;\r\n \r\n     // 输出结果\r\n"
+                }
+            ],
+            "date": 1762314320076,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main()\r\n{\r\n    int a,b,c;\r\n    int st,nd,rd; // 分别存储 最大(st)、中间(nd)、最小(rd)值\r\n    printf(\"INPUT THREE INTEGERS:\\n\");\r\n    scanf(\"%d%d%d\",&a,&b,&c);\r\n\r\n    // 1. 找出最大值 st\r\n    st = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);\r\n    // 2. 找出最小值 rd\r\n    rd = (a < b) ? ((a < c) ? a : c) : ((b < c) ? b : c);\r\n    // 3. 中间值 = 三数之和 - 最大值 - 最小值\r\n    nd = a + b + c - st - rd;\r\n\r\n    // 输出结果\r\n    printf(\"FROM LARGE TO SMALL: %d, %d, %d\\n\", st, nd, rd);\r\n    return 0;\r\n}"
+        }
+    ]
+}

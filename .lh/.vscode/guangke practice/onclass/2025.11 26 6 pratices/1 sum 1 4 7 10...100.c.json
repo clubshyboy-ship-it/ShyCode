@@ -1,0 +1,54 @@
+{
+    "sourceFile": ".vscode/guangke practice/onclass/2025.11 26 6 pratices/1 sum 1 4 7 10...100.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 9,
+            "patches": [
+                {
+                    "date": 1764125006769,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1764125057362,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,12 @@\n #include<stdio.h>\r\n+#include<windows.h>\r\n int main(){\r\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=1;\r\n+        printf(\"sum = %d\",sum);\r\n+        sleep(16);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764125078457,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=1;\r\n         printf(\"sum = %d\",sum);\r\n-        sleep(16);\r\n+        Sleep(16);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764125091794,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n int main(){\r\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=1;\r\n-        printf(\"sum = %d\",sum);\r\n+        printf(\"sum = %d\\n\",sum);\r\n         Sleep(16);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1764125181854,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n #include<windows.h>\r\n int main(){\r\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n-        sum+=1;\r\n+        sum+=i;\r\n         printf(\"sum = %d\\n\",sum);\r\n         Sleep(16);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n"
+                },
+                {
+                    "date": 1764125219658,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n int main(){\r\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=i;\r\n-        printf(\"sum = %d\\n\",sum);\r\n+        printf(\"sum = %d,ADD%d this round\\n\",sum,i);\r\n         Sleep(16);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1764125230819,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n int main(){\r\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=i;\r\n-        printf(\"sum = %d,ADD%d this round\\n\",sum,i);\r\n+        printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n         Sleep(16);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1764125248847,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n-        Sleep(16);\r\n+        Sleep(1);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764125258944,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n-        Sleep(1);\r\n+        // Sleep(1);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764125338674,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n     int sum =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n         sum+=i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n-        // Sleep(1);\r\n+        Sleep(16);\r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1764125006769,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main(){\r\n    int sum =0,i;\r\n    for(i=1;i<=100;i=i+3){\r\n        sum+=1;\r\n    }\r\n    printf(\"sum = %d\",sum);\r\n    return 0;\r\n}"
+        }
+    ]
+}

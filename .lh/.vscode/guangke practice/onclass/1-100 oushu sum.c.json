@@ -1,0 +1,114 @@
+{
+    "sourceFile": ".vscode/guangke practice/onclass/1-100 oushu sum.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 24,
+            "patches": [
+                {
+                    "date": 1763521461558,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1763521623721,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,29 @@\n #include <stdio.h>\r\n int main() {\r\n     int sum = 0;\r\n-    for (int i = 1; i <= 100; i++) {\r\n-        if (i % 2 == 0) {\r\n+    // for (int i = 1; i <= 100; i++) {\r\n+    //     if (i % 2 == 0) {\r\n+    //         sum += i;\r\n+    //     }\r\n+    // }\r\n+\r\n+    while(100){\r\n+        int i=1;\r\n+        int sum = 0;\r\n+         if (i%2 =0){\r\n             sum += i;\r\n-        }\r\n+         }\r\n+\r\n     }\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n     printf(\"Sum of even numbers from 1 to 100 is: %d\\n\", sum);\r\n     return 0;\r\n }\r\n \r\n"
+                },
+                {
+                    "date": 1763521665326,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n     //         sum += i;\r\n     //     }\r\n     // }\r\n \r\n-    while(100){\r\n+    while(i<=100){\r\n         int i=1;\r\n         int sum = 0;\r\n          if (i%2 =0){\r\n             sum += i;\r\n"
+                },
+                {
+                    "date": 1763521726645,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,13 +4,13 @@\n     // for (int i = 1; i <= 100; i++) {\r\n     //     if (i % 2 == 0) {\r\n     //         sum += i;\r\n     //     }\r\n-    // }\r\n-\r\n+    // }    \r\n+    int i=1;\r\n+    int sum = 0;\r\n+    \r\n     while(i<=100){\r\n-        int i=1;\r\n-        int sum = 0;\r\n          if (i%2 =0){\r\n             sum += i;\r\n          }\r\n \r\n"
+                },
+                {
+                    "date": 1763521760245,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,11 +7,11 @@\n     //     }\r\n     // }    \r\n     int i=1;\r\n     int sum = 0;\r\n-    \r\n+\r\n     while(i<=100){\r\n-         if (i%2 =0){\r\n+         if (i%2 ==0){\r\n             sum += i;\r\n          }\r\n \r\n     }\r\n"
+                },
+                {
+                    "date": 1763521778497,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n #include <stdio.h>\r\n int main() {\r\n-    int sum = 0;\r\n+    \r\n     // for (int i = 1; i <= 100; i++) {\r\n     //     if (i % 2 == 0) {\r\n     //         sum += i;\r\n     //     }\r\n"
+                },
+                {
+                    "date": 1763521878642,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,19 +1,15 @@\n #include <stdio.h>\r\n int main() {\r\n-    \r\n-    // for (int i = 1; i <= 100; i++) {\r\n-    //     if (i % 2 == 0) {\r\n-    //         sum += i;\r\n-    //     }\r\n-    // }    \r\n+\r\n     int i=1;\r\n     int sum = 0;\r\n \r\n     while(i<=100){\r\n          if (i%2 ==0){\r\n             sum += i;\r\n          }\r\n+         i++;\r\n \r\n     }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763521900185,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,26 +1,13 @@\n #include <stdio.h>\r\n int main() {\r\n-\r\n-    int i=1;\r\n+    int i = 1;\r\n     int sum = 0;\r\n-\r\n-    while(i<=100){\r\n-         if (i%2 ==0){\r\n+    while (i <= 100) {\r\n+        if (i % 2 == 0) {\r\n             sum += i;\r\n-         }\r\n-         i++;\r\n-\r\n+        }\r\n+        i++; // 这里别忘记增加i，否则会无限循环\r\n     }\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n\\ No newline at end of file\n     printf(\"Sum of even numbers from 1 to 100 is: %d\\n\", sum);\r\n     return 0;\r\n-}\r\n-\r\n- \n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763521915319,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,26 @@\n #include <stdio.h>\r\n int main() {\r\n-    int i = 1;\r\n+\r\n+    int i=1;\r\n     int sum = 0;\r\n-    while (i <= 100) {\r\n-        if (i % 2 == 0) {\r\n+\r\n+    while(i<=100){\r\n+         if (i%2 ==0){\r\n             sum += i;\r\n-        }\r\n\\ No newline at end of file\n-        i++; // 这里别忘记增加i，否则会无限循环\r\n+         }\r\n+         i++;\r\n+\r\n     }\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n     printf(\"Sum of even numbers from 1 to 100 is: %d\\n\", sum);\r\n     return 0;\r\n-}\n+}\r\n+\r\n+ \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1763521932812,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n          if (i%2 ==0){\r\n             sum += i;\r\n          }\r\n          i++;\r\n-\r\n+         printf(\"Current i is: %d\\n\", i);\r\n     }\r\n \r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763521963112,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n          if (i%2 ==0){\r\n             sum += i;\r\n          }\r\n          i++;\r\n-         printf(\"Current i is: %d\\n\", i);\r\n+         printf(\"Current i is: %d and sum is %d\\n\", i,sum);\r\n     }\r\n \r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763522031995,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,10 @@\n          if (i%2 ==0){\r\n             sum += i;\r\n          }\r\n          i++;\r\n-         printf(\"Current i is: %d and sum is %d\\n\", i,sum);\r\n+         printf(\"Current i is: %d and sum is %d\", i,sum);\r\n+        \r\n     }\r\n \r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763522112561,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,13 +4,14 @@\n     int i=1;\r\n     int sum = 0;\r\n \r\n     while(i<=100){\r\n-         if (i%2 ==0){\r\n+         if (i%2 ==0)\r\n+            {\r\n             sum += i;\r\n-         }\r\n+            }\r\n          i++;\r\n-         printf(\"Current i is: %d and sum is %d\", i,sum);\r\n+    if i <= 100 printf(\"Current i is: %d and sum is %d\", i,sum);\r\n         \r\n     }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763522226259,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n             {\r\n             sum += i;\r\n             }\r\n          i++;\r\n-    if i <= 100 printf(\"Current i is: %d and sum is %d\", i,sum);\r\n+    if (i <= 100){ printf(\"Current i is: %d and sum is %d\", i,sum)}else{};\r\n         \r\n     }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763522238442,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,11 @@\n             {\r\n             sum += i;\r\n             }\r\n          i++;\r\n-    if (i <= 100){ printf(\"Current i is: %d and sum is %d\", i,sum)}else{};\r\n+    if (i <= 100){ printf(\"Current i is: %d and sum is %d\", i,sum)\r\n+    }else{\r\n+         printf(\"Current i is: %d and sum is %d\", i,sum)};\r\n         \r\n     }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763522324402,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,11 +9,13 @@\n             {\r\n             sum += i;\r\n             }\r\n          i++;\r\n-    if (i <= 100){ printf(\"Current i is: %d and sum is %d\", i,sum)\r\n+    if (i <= 100){\r\n+        printf(\"Current i is: %d and sum is %d\", i,sum);\r\n     }else{\r\n-         printf(\"Current i is: %d and sum is %d\", i,sum)};\r\n+        printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\", i,sum);\r\n+        }\r\n         \r\n     }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1763522355409,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,18 +3,18 @@\n \r\n     int i=1;\r\n     int sum = 0;\r\n \r\n-    while(i<=100){\r\n+    while(i<=1000){\r\n          if (i%2 ==0)\r\n             {\r\n             sum += i;\r\n             }\r\n          i++;\r\n-    if (i <= 100){\r\n+    if (i <= 1000){\r\n         printf(\"Current i is: %d and sum is %d\", i,sum);\r\n     }else{\r\n-        printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\", i,sum);\r\n+        printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d    \", i,sum);\r\n         }\r\n         \r\n     }\r\n \r\n"
+                },
+                {
+                    "date": 1763522397711,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,18 +3,18 @@\n \r\n     int i=1;\r\n     int sum = 0;\r\n \r\n-    while(i<=1000){\r\n+    while(i<=100){\r\n          if (i%2 ==0)\r\n             {\r\n             sum += i;\r\n             }\r\n          i++;\r\n-    if (i <= 1000){\r\n+    if (i <= 100){\r\n         printf(\"Current i is: %d and sum is %d\", i,sum);\r\n     }else{\r\n-        printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d    \", i,sum);\r\n+        printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\\n \", i,sum);\r\n         }\r\n         \r\n     }\r\n \r\n"
+                },
+                {
+                    "date": 1763522411980,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n             sum += i;\r\n             }\r\n          i++;\r\n     if (i <= 100){\r\n-        printf(\"Current i is: %d and sum is %d\", i,sum);\r\n+        printf(\"Current i is: %d and sum is %d\\n\", i,sum);\r\n     }else{\r\n         printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\\n \", i,sum);\r\n         }\r\n         \r\n"
+                },
+                {
+                    "date": 1763522442584,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,14 +18,14 @@\n         \r\n     }\r\n \r\n \r\n+    \r\n \r\n \r\n \r\n \r\n \r\n-\r\n     printf(\"Sum of even numbers from 1 to 100 is: %d\\n\", sum);\r\n     return 0;\r\n }\r\n \r\n"
+                },
+                {
+                    "date": 1763522522878,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,21 +11,22 @@\n             }\r\n          i++;\r\n     if (i <= 100){\r\n         printf(\"Current i is: %d and sum is %d\\n\", i,sum);\r\n+         printf(\"\\033[38;5;2m这是绿色文本\\033[0m\\n\");\r\n     }else{\r\n         printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\\n \", i,sum);\r\n         }\r\n         \r\n     }\r\n \r\n \r\n-    \r\n \r\n \r\n \r\n \r\n \r\n+\r\n     printf(\"Sum of even numbers from 1 to 100 is: %d\\n\", sum);\r\n     return 0;\r\n }\r\n \r\n"
+                },
+                {
+                    "date": 1763522690834,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,9 @@\n             }\r\n          i++;\r\n     if (i <= 100){\r\n         printf(\"Current i is: %d and sum is %d\\n\", i,sum);\r\n-         printf(\"\\033[38;5;2m这是绿色文本\\033[0m\\n\");\r\n+   \r\n     }else{\r\n         printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\\n \", i,sum);\r\n         }\r\n         \r\n"
+                },
+                {
+                    "date": 1763522807810,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,10 +10,10 @@\n             sum += i;\r\n             }\r\n          i++;\r\n     if (i <= 100){\r\n-        printf(\"Current i is: %d and sum is %d\\n\", i,sum);\r\n-   \r\n+        printf(\"Current i is:\\033[38;5;1m %d\\033[0m and sum is \\033[38;5;2m %d\\033[0m\\n\", i,sum);\r\n+         printf(\"\\033[38;5;2m这是绿色文本\\033[0m\\n\");\r\n     }else{\r\n         printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\\n \", i,sum);\r\n         }\r\n         \r\n"
+                },
+                {
+                    "date": 1763522818766,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,9 @@\n             }\r\n          i++;\r\n     if (i <= 100){\r\n         printf(\"Current i is:\\033[38;5;1m %d\\033[0m and sum is \\033[38;5;2m %d\\033[0m\\n\", i,sum);\r\n-         printf(\"\\033[38;5;2m这是绿色文本\\033[0m\\n\");\r\n+        //  printf(\"\\033[38;5;2m这是绿色文本\\033[0m\\n\");\r\n     }else{\r\n         printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\\n \", i,sum);\r\n         }\r\n         \r\n"
+                },
+                {
+                    "date": 1763522868769,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n #include <stdio.h>\r\n+#include <windows.h>\r\n int main() {\r\n \r\n     int i=1;\r\n     int sum = 0;\r\n@@ -15,9 +16,9 @@\n         //  printf(\"\\033[38;5;2m这是绿色文本\\033[0m\\n\");\r\n     }else{\r\n         printf(\"Current i is: %d(final answer so 101 is okay) and sum is %d\\n \", i,sum);\r\n         }\r\n-        \r\n+        Sleep(16)\r\n     }\r\n \r\n \r\n \r\n"
+                }
+            ],
+            "date": 1763521461558,
+            "name": "Commit-0",
+            "content": "#include <stdio.h>\r\nint main() {\r\n    int sum = 0;\r\n    for (int i = 1; i <= 100; i++) {\r\n        if (i % 2 == 0) {\r\n            sum += i;\r\n        }\r\n    }\r\n    printf(\"Sum of even numbers from 1 to 100 is: %d\\n\", sum);\r\n    return 0;\r\n}\r\n\r\n "
+        }
+    ]
+}

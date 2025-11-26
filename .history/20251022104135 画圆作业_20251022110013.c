@@ -1,0 +1,22 @@
+#include<stdio.h>
+int main()
+{
+    const double p = 3.14115926;
+
+    int r;
+    double peri;
+    double area;
+
+    scanf("%d", &r);
+
+    int peri = 2*p*r;
+
+    printf("圆的面积为%.4f",peri);
+
+
+    return 0;
+}
+
+
+
+  //define 4 variables  

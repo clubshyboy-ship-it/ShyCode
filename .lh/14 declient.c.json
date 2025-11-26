@@ -1,0 +1,38 @@
+{
+    "sourceFile": "14 declient.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 5,
+            "patches": [
+                {
+                    "date": 1761096940257,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761097163980,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,23 @@\n-inc\n\\ No newline at end of file\n+#include<stiusd.h>\r\n+\r\n+int main()\r\n+{\r\n+  //define 4 variables\r\n+\r\n+short a = 32767;\r\n+printf(\"%d\\n\",a);\r\n+\r\n+short a = 32767;\r\n+printf(\"%d\\n\",a);\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+  //using sizeof to print the size of each variable\r\n+\r\n+\r\n+\r\n+\r\n+    return 0;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761097186065,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-#include<stiusd.h>\r\n+#include<stdio.h>\r\n \r\n int main()\r\n {\r\n   //define 4 variables\r\n"
+                },
+                {
+                    "date": 1761097222362,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,10 +6,10 @@\n \r\n short a = 32767;\r\n printf(\"%d\\n\",a);\r\n \r\n-short a = 32767;\r\n-printf(\"%d\\n\",a);\r\n+short b = 32767;\r\n+printf(\"%d\\n\",b);\r\n \r\n \r\n \r\n \r\n"
+                },
+                {
+                    "date": 1761097244934,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n \r\n short a = 32767;\r\n printf(\"%d\\n\",a);\r\n \r\n-short b = 32767;\r\n+short b = 32768;\r\n printf(\"%d\\n\",b);\r\n \r\n \r\n \r\n"
+                },
+                {
+                    "date": 1761097259489,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n \r\n short a = 32767;\r\n printf(\"%d\\n\",a);\r\n \r\n-short b = 32768;\r\n+short b = 32769;\r\n printf(\"%d\\n\",b);\r\n \r\n \r\n \r\n"
+                }
+            ],
+            "date": 1761096940257,
+            "name": "Commit-0",
+            "content": "inc"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "sourceFile": ".vscode/guangke practice/2025-11-05 biaodashi.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1762313136126,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1762313136126,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\n\r\nint main()\r\n{\r\n    int x,age,c,a,b;\r\n    x>=10;\r\n    (age>=13)||(age<=17);\r\n    (age<=18)&&(age>=60);\r\n    if(a>b){c=a;}else{c=b;}\r\n    if(a>b)c=a;else c=b;\r\n    c = (a>b)? a : b;\r\n\r\n\r\n    return 0;\r\n}"
+        }
+    ]
+}

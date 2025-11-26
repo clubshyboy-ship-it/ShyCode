@@ -1,0 +1,190 @@
+{
+    "sourceFile": ".vscode/THAT Book!/page 5 Exam1.4.3(2).c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 43,
+            "patches": [
+                {
+                    "date": 1761460283325,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761460733316,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,15 @@\n+#include<stdio.h>\r\n+int aplusb(int a,int b);//这里括号里不写东西行不行？int aplusb()\r\n+\r\n+int main()\r\n+{\r\n+    int a,b,c;\r\n+    print(\"input:\");\r\n+    scanf(\"%d%d,&a,&b\");\r\n+}\r\n+int aplusb(int a,int b)\r\n+{\r\n+    int a,b,c;\r\n+    c = a+b;\r\n+    return c;\r\n+}\r\n"
+                },
+                {
+                    "date": 1761460846747,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,28 +3,14 @@\n \r\n int main()\r\n {\r\n     int a,b,c;\r\n-    print(\"input:\");\r\n+    printf(\"input:\");\r\n     scanf(\"%d%d,&a,&b\");\r\n+    printf(\"output, which equeals to a+b:%d\",c);\r\n }\r\n int aplusb(int a,int b)\r\n {\r\n     int a,b,c;\r\n     c = a+b;\r\n     return c;\r\n }\r\n-#include<stdio.h>\r\n-int main()\r\n-{\r\n-    int a,b,c;\r\n-    print(\"input:\");\r\n-    scanf(\"%d%d,&a,&b\")\r\n-    \r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n\\ No newline at end of file\n-\r\n-}\n"
+                },
+                {
+                    "date": 1761460882540,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,11 +3,11 @@\n \r\n int main()\r\n {\r\n     int a,b,c;\r\n-    printf(\"input:\");\r\n+    printf(\"input:\\n\");\r\n     scanf(\"%d%d,&a,&b\");\r\n-    printf(\"output, which equeals to a+b:%d\",c);\r\n+    printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n }\r\n int aplusb(int a,int b)\r\n {\r\n     int a,b,c;\r\n"
+                },
+                {
+                    "date": 1761461047247,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,13 @@\n #include<stdio.h>\r\n-int aplusb(int a,int b);//这里括号里不写东西行不行？int aplusb()\r\n+int aplusb( a, b);//这里括号里不写东西行不行？int aplusb()\r\n \r\n int main()\r\n {\r\n     int a,b,c;\r\n     printf(\"input:\\n\");\r\n     scanf(\"%d%d,&a,&b\");\r\n+    aplusb(a,b)\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n }\r\n int aplusb(int a,int b)\r\n {\r\n"
+                },
+                {
+                    "date": 1761461087506,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n {\r\n     int a,b,c;\r\n     printf(\"input:\\n\");\r\n     scanf(\"%d%d,&a,&b\");\r\n-    aplusb(a,b)\r\n+    aplusb(a,b);\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n }\r\n int aplusb(int a,int b)\r\n {\r\n"
+                },
+                {
+                    "date": 1761461207703,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n #include<stdio.h>\r\n-int aplusb( a, b);//这里括号里不写东西行不行？int aplusb()\r\n+int aplusb(a,b);//这里括号里先不定变量类型行不行？int aplusb(a，b)\r\n \r\n int main()\r\n {\r\n     int a,b,c;\r\n@@ -8,10 +8,10 @@\n     scanf(\"%d%d,&a,&b\");\r\n     aplusb(a,b);\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n }\r\n-int aplusb(int a,int b)\r\n+int aplusb(int a,int b)//到这里再定义变量类型可以吗？\r\n {\r\n-    int a,b,c;\r\n+    int c;\r\n     c = a+b;\r\n     return c;\r\n }\r\n"
+                },
+                {
+                    "date": 1761461310490,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n #include<stdio.h>\r\n-int aplusb(a,b);//这里括号里先不定变量类型行不行？int aplusb(a，b)\r\n+int aplusb(int a,int b);//这里括号里先不定变量类型行不行？int aplusb(a，b)\r\n \r\n int main()\r\n {\r\n     int a,b,c;\r\n"
+                },
+                {
+                    "date": 1761461383588,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,8 +7,10 @@\n     printf(\"input:\\n\");\r\n     scanf(\"%d%d,&a,&b\");\r\n     aplusb(a,b);\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n+\r\n+    return 0;\r\n }\r\n int aplusb(int a,int b)//到这里再定义变量类型可以吗？\r\n {\r\n     int c;\r\n"
+                },
+                {
+                    "date": 1761461433438,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n int main()\r\n {\r\n     int a,b,c;\r\n     printf(\"input:\\n\");\r\n-    scanf(\"%d%d,&a,&b\");\r\n+    scanf(\"%d %d,&a,&b\");\r\n     aplusb(a,b);\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761461512245,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n {\r\n     int a,b,c;\r\n     printf(\"input:\\n\");\r\n     scanf(\"%d %d,&a,&b\");\r\n-    aplusb(a,b);\r\n+    c = aplusb(a,b);\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n \r\n     return 0;\r\n }\r\n"
+                },
+                {
+                    "date": 1761461588915,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n int main()\r\n {\r\n     int a,b,c;\r\n     printf(\"input:\\n\");\r\n-    scanf(\"%d %d,&a,&b\");\r\n+    scanf(\"%d %d, &a, &b\");\r\n     c = aplusb(a,b);\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761461674426,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n #include<stdio.h>\r\n-int aplusb(int a,int b);//这里括号里先不定变量类型行不行？int aplusb(a，b)\r\n-\r\n+int aplusb(int a,int b);\r\n int main()\r\n {\r\n     int a,b,c;\r\n     printf(\"input:\\n\");\r\n@@ -10,9 +9,9 @@\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n \r\n     return 0;\r\n }\r\n-int aplusb(int a,int b)//到这里再定义变量类型可以吗？\r\n+int aplusb(int a,int b)\r\n {\r\n     int c;\r\n     c = a+b;\r\n     return c;\r\n"
+                },
+                {
+                    "date": 1761461721819,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n int main()\r\n {\r\n     int a,b,c;\r\n     printf(\"input:\\n\");\r\n-    scanf(\"%d %d, &a, &b\");\r\n+    scanf(\"%d %d\",&a, &b);\r\n     c = aplusb(a,b);\r\n     printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761461798369,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,21 @@\n+#include<stdio.h>\r\n+\r\n+int aplusb(int a, int b);\r\n+\r\n+int main()\r\n+{\r\n+    int a, b, c;\r\n+    printf(\"input:\\n\");\r\n+    scanf(\"%d %d\", &a, &b);\r\n+    c = aplusb(a, b);\r\n+    printf(\"output, which equals to a+b:\\n  %d  \\n\", c);\r\n+\r\n+    return 0;\r\n+}\r\n+\r\n+int aplusb(int a, int b)\r\n+{\r\n+    int c;\r\n+    c = a + b;\r\n+    return c;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761461996383,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,16 @@\n-#include<stdio.h>\r\n+#include <stdio.h>\r\n \r\n int aplusb(int a, int b);\r\n \r\n int main()\r\n {\r\n     int a, b, c;\r\n     printf(\"input:\\n\");\r\n-    scanf(\"%d %d\", &a, &b);\r\n+    if (scanf(\"%d %d\", &a, &b) != 2) {\r\n+        printf(\"Error: Invalid input.\\n\");\r\n+        return 1;\r\n+    }\r\n     c = aplusb(a, b);\r\n     printf(\"output, which equals to a+b:\\n  %d  \\n\", c);\r\n \r\n     return 0;\r\n@@ -17,23 +20,5 @@\n {\r\n     int c;\r\n     c = a + b;\r\n     return c;\r\n-}\n-#include<stdio.h>\r\n-int aplusb(int a,int b);\r\n-int main()\r\n-{\r\n-    int a,b,c;\r\n-    printf(\"input:\\n\");\r\n-    scanf(\"%d %d\",&a, &b);\r\n-    c = aplusb(a,b);\r\n-    printf(\"output, which equeals to a+b:\\n  %d  \\n\",c);\r\n-\r\n-    return 0;\r\n-}\r\n-int aplusb(int a,int b)\r\n-{\r\n-    int c;\r\n-    c = a+b;\r\n-    return c;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761462036185,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,16 +1,13 @@\n-#include <stdio.h>\r\n+#include<stdio.h>\r\n \r\n int aplusb(int a, int b);\r\n \r\n int main()\r\n {\r\n     int a, b, c;\r\n     printf(\"input:\\n\");\r\n-    if (scanf(\"%d %d\", &a, &b) != 2) {\r\n-        printf(\"Error: Invalid input.\\n\");\r\n-        return 1;\r\n-    }\r\n+    scanf(\"%d %d\", &a, &b);\r\n     c = aplusb(a, b);\r\n     printf(\"output, which equals to a+b:\\n  %d  \\n\", c);\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761462121094,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n     scanf(\"%d %d\", &a, &b);\r\n     c = aplusb(a, b);\r\n     printf(\"output, which equals to a+b:\\n  %d  \\n\", c);\r\n \r\n-    return 0;\r\n+    return 0\r\n }\r\n \r\n int aplusb(int a, int b)\r\n {\r\n"
+                },
+                {
+                    "date": 1761462126818,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n     scanf(\"%d %d\", &a, &b);\r\n     c = aplusb(a, b);\r\n     printf(\"output, which equals to a+b:\\n  %d  \\n\", c);\r\n \r\n-    return 0\r\n+    return 0;\r\n }\r\n \r\n int aplusb(int a, int b)\r\n {\r\n"
+                },
+                {
+                    "date": 1761462143465,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n {\r\n     int a, b, c;\r\n     printf(\"input:\\n\");\r\n     scanf(\"%d %d\", &a, &b);\r\n-    c = aplusb(a, b);\r\n+    c = aplusb(a,b);\r\n     printf(\"output, which equals to a+b:\\n  %d  \\n\", c);\r\n \r\n     return 0;\r\n }\r\n"
+                },
+                {
+                    "date": 1761462193951,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,15 +1,15 @@\n #include<stdio.h>\r\n \r\n-int aplusb(int a, int b);\r\n+int aplusb(int a,int b);\r\n \r\n int main()\r\n {\r\n     int a, b, c;\r\n     printf(\"input:\\n\");\r\n-    scanf(\"%d %d\", &a, &b);\r\n+    scanf(\"%d %d\",&a,&b);\r\n     c = aplusb(a,b);\r\n-    printf(\"output, which equals to a+b:\\n  %d  \\n\", c);\r\n+    printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n     return 0;\r\n }\r\n \r\n"
+                },
+                {
+                    "date": 1761462239468,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n int main()\r\n {\r\n     int a, b, c;\r\n     printf(\"input:\\n\");\r\n-    scanf(\"%d %d\",&a,&b);\r\n+    scanf(\"%d%d\",&a,&b);\r\n     c = aplusb(a,b);\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761462437396,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,21 +1,21 @@\n #include<stdio.h>\r\n \r\n-int aplusb(int a,int b);\r\n+int aplusb(int a,int b);//** \r\n \r\n int main()\r\n {\r\n     int a, b, c;\r\n     printf(\"input:\\n\");\r\n-    scanf(\"%d%d\",&a,&b);\r\n-    c = aplusb(a,b);\r\n+    scanf(\"%d%d\",&a,&b);//***\r\n+    c = aplusb(a,b);//+\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n     return 0;\r\n }\r\n \r\n int aplusb(int a, int b)\r\n {\r\n-    int c;\r\n+    int c;//+++\r\n     c = a + b;\r\n     return c;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761462714810,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,20 +1,21 @@\n #include<stdio.h>\r\n \r\n-int aplusb(int a,int b);//** \r\n+int plusoooo(int a,int b);//**\r\n+int minusoooo(int a,int b);// lowkeythough minus is also a good name but nah\r\n \r\n int main()\r\n {\r\n     int a, b, c;\r\n     printf(\"input:\\n\");\r\n     scanf(\"%d%d\",&a,&b);//***\r\n-    c = aplusb(a,b);//+\r\n+    c = plusoooo(a,b);//+\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n     return 0;\r\n }\r\n \r\n-int aplusb(int a, int b)\r\n+int plusoooo(int a, int b)\r\n {\r\n     int c;//+++\r\n     c = a + b;\r\n     return c;\r\n"
+                },
+                {
+                    "date": 1761462961331,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,5 +18,14 @@\n {\r\n     int c;//+++\r\n     c = a + b;\r\n     return c;\r\n+}\r\n+\r\n+int minusoooo(int a,int b);\r\n+{\r\n+    int fuck;\r\n+    fuck = a-b;\r\n+    return fuck;\r\n+\r\n+\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761463027694,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -25,7 +25,5 @@\n {\r\n     int fuck;\r\n     fuck = a-b;\r\n     return fuck;\r\n-\r\n-\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761463128224,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,29 @@\n+#include<stdio.h>\r\n+\r\n+int plusoooo(int a,int b);//**\r\n+int minusoooo(int a,int b);// lowkeythough minus is also a good name but nah\r\n+\r\n+int main()\r\n+{\r\n+    int a, b, c;\r\n+    printf(\"input:\\n\");\r\n+    scanf(\"%d%d\",&a,&b);//***\r\n+    c = plusoooo(a,b);//+\r\n+    printf(\"output, which equals to a+b:%d  \\n\", c);\r\n+\r\n+    return 0;\r\n+}\r\n+\r\n+int plusoooo(int a, int b)\r\n+{\r\n+    int c;//+++\r\n+    c = a + b;\r\n+    return c;\r\n+}\r\n+\r\n+int minusoooo(int a,int b)\r\n+{\r\n+    int fuck;\r\n+    fuck = a-b;\r\n+    return fuck;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761463327884,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,12 +4,14 @@\n int minusoooo(int a,int b);// lowkeythough minus is also a good name but nah\r\n \r\n int main()\r\n {\r\n-    int a, b, c;\r\n+    int a, b, c,d;\r\n     printf(\"input:\\n\");\r\n     scanf(\"%d%d\",&a,&b);//***\r\n     c = plusoooo(a,b);//+\r\n+    d = minusoooo(a,b);\r\n+    printf(\"the =result of a-b:%d\\n\",d);\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n     return 0;\r\n }\r\n@@ -25,34 +27,5 @@\n {\r\n     int fuck;\r\n     fuck = a-b;\r\n     return fuck;\r\n-}\n-#include<stdio.h>\r\n-\r\n-int plusoooo(int a,int b);//**\r\n-int minusoooo(int a,int b);// lowkeythough minus is also a good name but nah\r\n-\r\n-int main()\r\n-{\r\n-    int a, b, c;\r\n-    printf(\"input:\\n\");\r\n-    scanf(\"%d%d\",&a,&b);//***\r\n-    c = plusoooo(a,b);//+\r\n-    printf(\"output, which equals to a+b:%d  \\n\", c);\r\n-\r\n-    return 0;\r\n-}\r\n-\r\n-int plusoooo(int a, int b)\r\n-{\r\n-    int c;//+++\r\n-    c = a + b;\r\n-    return c;\r\n-}\r\n-\r\n-int minusoooo(int a,int b);\r\n-{\r\n-    int fuck;\r\n-    fuck = a-b;\r\n-    return fuck;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761463407630,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,10 +5,13 @@\n \r\n int main()\r\n {\r\n     int a, b, c,d;\r\n-    printf(\"input:\\n\");\r\n-    scanf(\"%d%d\",&a,&b);//***\r\n+    printf(\"input your AAAAAAAAA:\\n\");\r\n+    // scanf(\"%d%d\",&a,&b);//***\r\n+    scanf(\"%d\",&a);//***\r\n+    printf(\"input your BBBBBBBBB:\\n\");\r\n+    scanf(\"%d\",&b);//***\r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n     printf(\"the =result of a-b:%d\\n\",d);\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n"
+                },
+                {
+                    "date": 1761463551015,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,13 +5,13 @@\n \r\n int main()\r\n {\r\n     int a, b, c,d;\r\n-    printf(\"input your AAAAAAAAA:\\n\");\r\n+    printf(\"input your AAAAAAAAA*^-^:\\n\");\r\n     // scanf(\"%d%d\",&a,&b);//***\r\n     scanf(\"%d\",&a);//***\r\n-    printf(\"input your BBBBBBBBB:\\n\");\r\n-    scanf(\"%d\",&b);//***\r\n+    printf(\"input your BBBBBBBBB*^.^:\\n\");\r\n+    scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n     printf(\"the =result of a-b:%d\\n\",d);\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n"
+                },
+                {
+                    "date": 1761463824499,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,8 +15,10 @@\n     d = minusoooo(a,b);\r\n     printf(\"the =result of a-b:%d\\n\",d);\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n+    system(\"pause\"); // 调用system函数，使用pause命令\r\n+\r\n     return 0;\r\n }\r\n \r\n int plusoooo(int a, int b)\r\n"
+                },
+                {
+                    "date": 1761463978858,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n     printf(\"input your BBBBBBBBB*^.^:\\n\");\r\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n-    printf(\"the =result of a-b:%d\\n\",d);\r\n+    printf(\"the result of a-b is:%d\\n\",d);\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n     system(\"pause\"); // 调用system函数，使用pause命令\r\n \r\n"
+                },
+                {
+                    "date": 1761464017672,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,10 @@\n     printf(\"input your BBBBBBBBB*^.^:\\n\");\r\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n-    printf(\"the result of a-b is:%d\\n\",d);\r\n-    printf(\"output, which equals to a+b:%d  \\n\", c);\r\n+    printf(\"the result of a-b is:是%d捏\\n\",d);\r\n+    printf(\"output, which equals to a+b:是%d呢！  \\n\", c);\r\n \r\n     system(\"pause\"); // 调用system函数，使用pause命令\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761464112538,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n #include<stdio.h>\r\n+#include<stdlib.h>\r\n \r\n int plusoooo(int a,int b);//**\r\n int minusoooo(int a,int b);// lowkeythough minus is also a good name but nah\r\n \r\n"
+                },
+                {
+                    "date": 1761464136781,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n     printf(\"the result of a-b is:是%d捏\\n\",d);\r\n-    printf(\"output, which equals to a+b:是%d呢！  \\n\", c);\r\n+    printf(\"output, which equals to a+b:是%d呢  \\n\", c);\r\n \r\n     system(\"pause\"); // 调用system函数，使用pause命令\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761464190190,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,5 @@\n #include<stdio.h>\r\n-#include<stdlib.h>\r\n \r\n int plusoooo(int a,int b);//**\r\n int minusoooo(int a,int b);// lowkeythough minus is also a good name but nah\r\n \r\n"
+                },
+                {
+                    "date": 1761464214749,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,10 @@\n     printf(\"input your BBBBBBBBB*^.^:\\n\");\r\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n-    printf(\"the result of a-b is:是%d捏\\n\",d);\r\n-    printf(\"output, which equals to a+b:是%d呢  \\n\", c);\r\n+    printf(\"the result of a-b is:%d\\n\",d);\r\n+    printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n     system(\"pause\"); // 调用system函数，使用pause命令\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761464321408,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n     int a, b, c,d;\r\n     printf(\"input your AAAAAAAAA*^-^:\\n\");\r\n     // scanf(\"%d%d\",&a,&b);//***\r\n     scanf(\"%d\",&a);//***\r\n-    printf(\"input your BBBBBBBBB*^.^:\\n\");\r\n+    printf(\"input your BBBBBBBBB*^.^:\\n\");  \r\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n     printf(\"the result of a-b is:%d\\n\",d);\r\n"
+                },
+                {
+                    "date": 1761464336800,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,9 +15,9 @@\n     d = minusoooo(a,b);\r\n     printf(\"the result of a-b is:%d\\n\",d);\r\n     printf(\"output, which equals to a+b:%d  \\n\", c);\r\n \r\n-    system(\"pause\"); // 调用system函数，使用pause命令\r\n+    system(\"pause\"); // 调用system函数，使用pause命令5\r\n \r\n     return 0;\r\n }\r\n \r\n"
+                },
+                {
+                    "date": 1761464695768,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,10 @@\n     printf(\"input your BBBBBBBBB*^.^:\\n\");  \r\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n-    printf(\"the result of a-b is:%d\\n\",d);\r\n-    printf(\"output, which equals to a+b:%d  \\n\", c);\r\n+    printf(\"the result of a-b is:是%d捏\\n\",d);\r\n+    printf(\"output, which equals to a+b:是%d呢！  \\n\", c);\r\n \r\n     system(\"pause\"); // 调用system函数，使用pause命令5\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761464733886,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n     printf(\"the result of a-b is:是%d捏\\n\",d);\r\n     printf(\"output, which equals to a+b:是%d呢！  \\n\", c);\r\n-\r\n+    \r\n     system(\"pause\"); // 调用system函数，使用pause命令5\r\n \r\n     return 0;\r\n }\r\n"
+                },
+                {
+                    "date": 1761465092710,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,10 @@\n     printf(\"input your BBBBBBBBB*^.^:\\n\");  \r\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n-    printf(\"the result of a-b is:是%d捏\\n\",d);\r\n-    printf(\"output, which equals to a+b:是%d呢！  \\n\", c);\r\n+    printf(\"the result of a-b is:%d,whata genius\\n\",d);\r\n+    printf(\"OMG a+b is %d!!!\\n\", c);\r\n     \r\n     system(\"pause\"); // 调用system函数，使用pause命令5\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761465125704,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,10 @@\n     printf(\"input your BBBBBBBBB*^.^:\\n\");  \r\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n-    printf(\"the result of a-b is:%d,whata genius\\n\",d);\r\n+\r\n+    printf(\"\\nthe result of a-b is:%d,whata genius\\n\",d);\r\n     printf(\"OMG a+b is %d!!!\\n\", c);\r\n     \r\n     system(\"pause\"); // 调用system函数，使用pause命令5\r\n \r\n"
+                },
+                {
+                    "date": 1761465167626,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,10 +13,10 @@\n     scanf(\"%d\",&b);//*** \r\n     c = plusoooo(a,b);//+\r\n     d = minusoooo(a,b);\r\n \r\n-    printf(\"\\nthe result of a-b is:%d,whata genius\\n\",d);\r\n-    printf(\"OMG a+b is %d!!!\\n\", c);\r\n+    printf(\"\\nthe result of a-b is:%d,whata genius\\n\\n\",d);\r\n+    printf(\"OMG a+b is %d!!!\\n\\n\", c);\r\n     \r\n     system(\"pause\"); // 调用system函数，使用pause命令5\r\n \r\n     return 0;\r\n"
+                }
+            ],
+            "date": 1761460283325,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main()\r\n{\r\n    int a,b,c;\r\n    print(\"input:\");\r\n    scanf(\"%d%d,&a,&b\")\r\n    \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n}"
+        }
+    ]
+}

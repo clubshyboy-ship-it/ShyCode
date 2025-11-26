@@ -1,0 +1,30 @@
+{
+    "sourceFile": ".vscode/guangke practice/offclass/2025-11-07 .c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1762519880906,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1762520069494,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,9 @@\n #include<stdio.h>\r\n int main(){\r\n+\r\n+while(1){\r\n+\r\n printf(\"input a letter:\");\r\n char a;\r\n scanf(\"%c\",&a);\r\n \r\n@@ -10,8 +13,10 @@\n else if(a>='A'&& a<='Z')\r\n a +=32;\r\n \r\n printf(\"converted:%c\\n\",a);\r\n+\r\n+}\r\n return 0;\r\n \r\n \r\n \r\n"
+                },
+                {
+                    "date": 1762520178888,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,23 +1,23 @@\n #include<stdio.h>\r\n int main(){\r\n \r\n-while(1){\r\n+    while(1){\r\n \r\n-printf(\"input a letter:\");\r\n-char a;\r\n-scanf(\"%c\",&a);\r\n+        printf(\"input a letter:\");\r\n+        char a;\r\n+        scanf(\"%c\",&a);\r\n \r\n-if(a>='a'&& a<='z')\r\n-a = a -32;\r\n-//a -=32;\r\n-else if(a>='A'&& a<='Z')\r\n-a +=32;\r\n+        if(a>='a'&& a<='z')\r\n+        a = a -32;\r\n+        //a -=32;\r\n+        else if(a>='A'&& a<='Z')\r\n+        a +=32;\r\n \r\n-printf(\"converted:%c\\n\",a);\r\n+        printf(\"converted:%c\\n\",a);\r\n \r\n-}\r\n-return 0;\r\n+    }\r\n+    return 0;\r\n \r\n \r\n \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1762520238018,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,8 +13,9 @@\n         else if(a>='A'&& a<='Z')\r\n         a +=32;\r\n \r\n         printf(\"converted:%c\\n\",a);\r\n+        getchar();\r\n \r\n     }\r\n     return 0;\r\n \r\n"
+                }
+            ],
+            "date": 1762519880906,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main(){\r\nprintf(\"input a letter:\");\r\nchar a;\r\nscanf(\"%c\",&a);\r\n\r\nif(a>='a'&& a<='z')\r\na = a -32;\r\n//a -=32;\r\nelse if(a>='A'&& a<='Z')\r\na +=32;\r\n\r\nprintf(\"converted:%c\\n\",a);\r\nreturn 0;\r\n\r\n\r\n\r\n}"
+        }
+    ]
+}

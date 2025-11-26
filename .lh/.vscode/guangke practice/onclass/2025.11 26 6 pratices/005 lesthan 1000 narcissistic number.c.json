@@ -1,0 +1,34 @@
+{
+    "sourceFile": ".vscode/guangke practice/onclass/2025.11 26 6 pratices/005 lesthan 1000 narcissistic number.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1764128829943,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1764128862407,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,16 @@\n #include<stdio.h>\r\n+#include<windows.h>\r\n int main(){\r\n-    for(int i = 100;i<1000;i=i+1){\r\n+    for(int i = 100;i<100000;i=i+1){\r\n         int X__ = i/100;\r\n         int _X_ = i%100/10;\r\n         int __X = i%10;\r\n         if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n             printf(\"%d\\n\",i);\r\n+            Sleep(16);\r\n         }\r\n-        \r\n \r\n \r\n+\r\n     }\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764128875788,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n-    for(int i = 100;i<100000;i=i+1){\r\n+    for(int i = 100;i<100000000;i=i+1){\r\n         int X__ = i/100;\r\n         int _X_ = i%100/10;\r\n         int __X = i%10;\r\n         if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n"
+                },
+                {
+                    "date": 1764128905827,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n-    for(int i = 100;i<100000000;i=i+1){\r\n+    for(int i = 1;i<1000;i=i+1){\r\n         int X__ = i/100;\r\n         int _X_ = i%100/10;\r\n         int __X = i%10;\r\n         if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n"
+                },
+                {
+                    "date": 1764129055312,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,16 +1,29 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n     for(int i = 1;i<1000;i=i+1){\r\n+\r\n         int X__ = i/100;\r\n         int _X_ = i%100/10;\r\n         int __X = i%10;\r\n+\r\n         if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n             printf(\"%d\\n\",i);\r\n             Sleep(16);\r\n         }\r\n \r\n \r\n \r\n\\ No newline at end of file\n     }\r\n-}\n+}\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n"
+                }
+            ],
+            "date": 1764128829943,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main(){\r\n    for(int i = 100;i<1000;i=i+1){\r\n        int X__ = i/100;\r\n        int _X_ = i%100/10;\r\n        int __X = i%10;\r\n        if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n            printf(\"%d\\n\",i);\r\n        }\r\n        \r\n\r\n\r\n    }\r\n}"
+        }
+    ]
+}

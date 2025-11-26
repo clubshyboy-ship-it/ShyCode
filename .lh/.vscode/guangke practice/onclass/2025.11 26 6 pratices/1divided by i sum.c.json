@@ -1,0 +1,78 @@
+{
+    "sourceFile": ".vscode/guangke practice/onclass/2025.11 26 6 pratices/1divided by i sum.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 15,
+            "patches": [
+                {
+                    "date": 1764125338668,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1764125496028,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,15 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n-    int sum =0,i;\r\n+    int sum =0,sum_float =0,i;\r\n     for(i=1;i<=100;i=i+3){\r\n-        sum+=i;\r\n+        sum+=1/i;\r\n+        sum_float+=1.0/i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n+        printf(\"sum = %lf,add %lf this round\\n\",sum_float,i);\r\n         Sleep(16);  \r\n     }\r\n     printf(\"sum = %d\",sum);\r\n+    printf(\"sum_float = %d\",sum_float);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764125515474,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n     for(i=1;i<=100;i=i+3){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n-        printf(\"sum = %lf,add %lf this round\\n\",sum_float,i);\r\n+        printf(\"sum_float = %lf,add %lf this round\\n\",sum_float,i);\r\n         Sleep(16);  \r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     printf(\"sum_float = %d\",sum_float);\r\n"
+                },
+                {
+                    "date": 1764125545638,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n     int sum =0,sum_float =0,i;\r\n-    for(i=1;i<=100;i=i+3){\r\n+    for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n         printf(\"sum_float = %lf,add %lf this round\\n\",sum_float,i);\r\n"
+                },
+                {
+                    "date": 1764125653185,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n-    int sum =0,sum_float =0,i;\r\n+    float sum =0,sum_float =0,i;\r\n     for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n"
+                },
+                {
+                    "date": 1764125672839,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n-    float sum =0,sum_float =0,i;\r\n+    double sum =0,sum_float =0,i;\r\n     for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n"
+                },
+                {
+                    "date": 1764125723120,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,17 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n-    double sum =0,sum_float =0,i;\r\n+    int sum =0;\r\n+    double sum_float =0,i;\r\n+\r\n     for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;\r\n+\r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n         printf(\"sum_float = %lf,add %lf this round\\n\",sum_float,i);\r\n+        \r\n         Sleep(16);  \r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     printf(\"sum_float = %d\",sum_float);\r\n"
+                },
+                {
+                    "date": 1764125738414,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,10 +8,10 @@\n         sum+=1/i;\r\n         sum_float+=1.0/i;\r\n \r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n-        printf(\"sum_float = %lf,add %lf this round\\n\",sum_float,i);\r\n-        \r\n+        printf(\"sum_float = %lf,add %lf this round\\n\\n\",sum_float,i);\r\n+\r\n         Sleep(16);  \r\n     }\r\n     printf(\"sum = %d\",sum);\r\n     printf(\"sum_float = %d\",sum_float);\r\n"
+                },
+                {
+                    "date": 1764125776863,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,8 +12,8 @@\n         printf(\"sum_float = %lf,add %lf this round\\n\\n\",sum_float,i);\r\n \r\n         Sleep(16);  \r\n     }\r\n-    printf(\"sum = %d\",sum);\r\n-    printf(\"sum_float = %d\",sum_float);\r\n+    printf(\"sum = %d\\n\",sum);\r\n+    printf(\"sum_float = %d\\n\",sum_float);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764125808612,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,7 +13,7 @@\n \r\n         Sleep(16);  \r\n     }\r\n     printf(\"sum = %d\\n\",sum);\r\n-    printf(\"sum_float = %d\\n\",sum_float);\r\n+    printf(\"sum_float = %lf\\n\",sum_float);\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764125866259,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,10 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n     int sum =0;\r\n-    double sum_float =0,i;\r\n+    double sum_float =0;\r\n+    int i = 1;\r\n \r\n     for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;\r\n"
+                },
+                {
+                    "date": 1764125876878,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n     int i = 1;\r\n \r\n     for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n-        sum_float+=1.0/i;\r\n+        sum_float+=1.0/i;   \r\n \r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n         printf(\"sum_float = %lf,add %lf this round\\n\\n\",sum_float,i);\r\n \r\n"
+                },
+                {
+                    "date": 1764125971222,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n         sum+=1/i;\r\n         sum_float+=1.0/i;   \r\n \r\n         printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n-        printf(\"sum_float = %lf,add %lf this round\\n\\n\",sum_float,i);\r\n+        printf(\"sum_float = %lf,add %d this round\\n\\n\",sum_float,i);\r\n \r\n         Sleep(16);  \r\n     }\r\n     printf(\"sum = %d\\n\",sum);\r\n"
+                },
+                {
+                    "date": 1764126016986,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,10 +8,10 @@\n     for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;   \r\n \r\n-        printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n-        printf(\"sum_float = %lf,add %d this round\\n\\n\",sum_float,i);\r\n+        printf(\"sum = %d,add %d this round\\n\",sum,1/i);\r\n+        printf(\"round %d sum_float = %lf,add %d this round\\n\\n\",i,sum_float,1.0/i);\r\n \r\n         Sleep(16);  \r\n     }\r\n     printf(\"sum = %d\\n\",sum);\r\n"
+                },
+                {
+                    "date": 1764126141579,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n     for(i=1;i<=100;i=i+1){\r\n         sum+=1/i;\r\n         sum_float+=1.0/i;   \r\n \r\n-        printf(\"sum = %d,add %d this round\\n\",sum,1/i);\r\n+        printf(\"sum = %d,add %d this round\\n\",sum,1/i);//这是错误的，因为这里的i是变化的\r\n         printf(\"round %d sum_float = %lf,add %d this round\\n\\n\",i,sum_float,1.0/i);\r\n \r\n         Sleep(16);  \r\n     }\r\n"
+                },
+                {
+                    "date": 1764126200699,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,32 @@\n+#include<stdio.h>\r\n+#include<windows.h>\r\n+int main(){\r\n+    int sum = 0;\r\n+    double sum_float = 0.0;\r\n+    int i = 1;\r\n+\r\n+    for(i = 1; i <= 10; i = i + 1){ // 减少循环次数以便观察效果\r\n+        // 整数除法，sum 最终为 1\r\n+        sum += 1/i; \r\n+        \r\n+        // 浮点数除法，sum_float 正确累加\r\n+        double term = 1.0/i; // 存储当前项的值\r\n+        sum_float += term; \r\n+\r\n+        // 使用字段宽度 %-3d 和 %10.5lf 进行格式化\r\n+        printf(\"sum = %-3d, add %-3d this round\\n\", sum, i); \r\n+        printf(\"sum_float = %10.5lf, add %10.5lf this round\\n\\n\", sum_float, term); \r\n+        \r\n+        // 为了观察 i 的值对齐，把 i 也打印出来\r\n+        // printf(\"Current i = %-3d\\n\", i); \r\n+\r\n+        Sleep(16);  \r\n+    }\r\n+    \r\n+    printf(\"--- Final Results ---\\n\");\r\n+    // 最终结果也使用格式化对齐\r\n+    printf(\"sum (INT_DIV)   = %-3d\\n\", sum); \r\n+    printf(\"sum_float (DOUBLE) = %10.5lf\\n\", sum_float); \r\n+    \r\n+    return 0;\r\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1764125338668,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\n#include<windows.h>\r\nint main(){\r\n    int sum =0,i;\r\n    for(i=1;i<=100;i=i+3){\r\n        sum+=i;\r\n        printf(\"sum = %d,add %d this round\\n\",sum,i);\r\n        Sleep(16);  \r\n    }\r\n    printf(\"sum = %d\",sum);\r\n    return 0;\r\n}"
+        }
+    ]
+}

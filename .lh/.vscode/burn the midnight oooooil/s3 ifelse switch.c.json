@@ -1,0 +1,34 @@
+{
+    "sourceFile": ".vscode/burn the midnight oooooil/s3 ifelse switch.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1762393794306,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1762393834446,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n #include<stdio.h>\r\n int main()\r\n {\r\n     int a,b,c;\r\n-    scanf(\"%d%d%d\",a,b,c);\r\n+    scanf(\"%d%\",a,b,c);\r\n     if(a>=20)\r\n \r\n     printf(\"a\");\r\n \r\n"
+                },
+                {
+                    "date": 1762393882693,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,16 @@\n #include<stdio.h>\r\n int main()\r\n {\r\n     int a,b,c;\r\n-    scanf(\"%d%\",a,b,c);\r\n+    scanf(\"%d%d%d\",a,b,c);\r\n+    \r\n     if(a>=20)\r\n \r\n     printf(\"a\");\r\n \r\n     else\r\n \r\n     printf(\"b\");\r\n+\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1762393919411,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n #include<stdio.h>\r\n int main()\r\n {\r\n-    int a,b,c;\r\n-    scanf(\"%d%d%d\",a,b,c);\r\n+    int a;\r\n+    scanf(\"%d\",a);\r\n     \r\n     if(a>=20)\r\n \r\n     printf(\"a\");\r\n"
+                },
+                {
+                    "date": 1762394265258,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n #include<stdio.h>\r\n int main()\r\n {\r\n     int a;\r\n-    scanf(\"%d\",a);\r\n+    scanf(\"%d\",&a);\r\n     \r\n     if(a>=20)\r\n \r\n     printf(\"a\");\r\n"
+                }
+            ],
+            "date": 1762393794306,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main()\r\n{\r\n    int a,b,c;\r\n    scanf(\"%d%d%d\",a,b,c);\r\n    if(a>=20)\r\n\r\n    printf(\"a\");\r\n\r\n    else\r\n\r\n    printf(\"b\");\r\n    return 0;\r\n}"
+        }
+    ]
+}

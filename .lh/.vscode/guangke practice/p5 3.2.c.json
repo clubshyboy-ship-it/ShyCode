@@ -1,0 +1,18 @@
+{
+    "sourceFile": ".vscode/guangke practice/p5 3.2.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1761104808895,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1761104808895,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main()\r\n{\r\n    int a;\r\n    printf(\"请输入一个整数a:\");\r\n    scanf(\"%d\",&a);\r\n\r\n    int b;\r\n    printf(\"请输入另一个整数b:\");\r\n    scanf(\"%d\",&b);\r\n\r\n\r\n    int s1=a+b;\r\n    int s2=a-b;\r\n\r\n    printf(\"%d\\n\",s1);\r\n    printf(\"%d\",s2);\r\n    \r\n    return 0;\r\n}"
+        }
+    ]
+}

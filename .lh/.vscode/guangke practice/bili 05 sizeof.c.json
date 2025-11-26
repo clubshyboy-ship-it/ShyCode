@@ -1,0 +1,18 @@
+{
+    "sourceFile": ".vscode/guangke practice/bili 05 sizeof.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1761184871515,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1761184871515,
+            "name": "Commit-0",
+            "content": "#include <stdio.h>\r\nint main()\r\n{   \r\n\r\nprintf(\"sizeof char=%d\\n\", sizeof(char));\r\nprintf(\"sizeof short=%d\\n\", sizeof(short));\r\nprintf(\"sizeof int=%d\\n\", sizeof(int));\r\nprintf(\"sizeof long=%d\\n\", sizeof(long));\r\nprintf(\"sizeof long long=%d\\n\", sizeof(long long));\r\n\r\n}"
+        }
+    ]
+}

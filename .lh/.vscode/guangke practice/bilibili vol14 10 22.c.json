@@ -1,0 +1,58 @@
+{
+    "sourceFile": ".vscode/guangke practice/bilibili vol14 10 22.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 10,
+            "patches": [
+                {
+                    "date": 1761129464986,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761144851230,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,17 @@\n+#include <stdio.h>\r\n+int main()\r\n+{\r\n \r\n \r\n-\r\n //short短整型windows2个字节（-32768~32767)\r\n short a =10;\r\n printf(\"%d\\n\",a);\r\n //int整数windows4个字节（-2147483648～2147483647）\r\n-int b=100;\r\n+int b = 100;\r\n printf(\"%d\\n\",b);\r\n\\ No newline at end of file\n //1ong长整数windows4个字节（-2147483648~2147483647）\r\n-IILinux32位4个字节64位8位\r\n-long c=10eeL|\r\n-//2.利用sizeof测量每一种数据类型占用多少字节？\n+long c=10\r\n+//2.利用sizeof测量每一种数据类型占用多少字节？\r\n+\r\n+\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761180904582,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,13 @@\n //int整数windows4个字节（-2147483648～2147483647）\r\n int b = 100;\r\n printf(\"%d\\n\",b);\r\n //1ong长整数windows4个字节（-2147483648~2147483647）\r\n-long c=10\r\n+long c=1000;\r\n+long c=1000L;\r\n+\r\n+\r\n+\r\n //2.利用sizeof测量每一种数据类型占用多少字节？\r\n \r\n \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761180939612,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,12 +10,15 @@\n int b = 100;\r\n printf(\"%d\\n\",b);\r\n //1ong长整数windows4个字节（-2147483648~2147483647）\r\n long c=1000;\r\n-long c=1000L;\r\n+long c1 = 1000L;\r\n \r\n+printf(\"%ld\\n\",c);\r\n+printf(\"%ld\\n\",c1);\r\n \r\n \r\n+\r\n //2.利用sizeof测量每一种数据类型占用多少字节？\r\n \r\n \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761180970833,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,10 +9,10 @@\n //int整数windows4个字节（-2147483648～2147483647）\r\n int b = 100;\r\n printf(\"%d\\n\",b);\r\n //1ong长整数windows4个字节（-2147483648~2147483647）\r\n-long c=1000;\r\n-long c1 = 1000L;\r\n+long c=10009999999999999999L;\r\n+long c1 = 10009999999999999999L;\r\n \r\n printf(\"%ld\\n\",c);\r\n printf(\"%ld\\n\",c1);\r\n \r\n"
+                },
+                {
+                    "date": 1761181018096,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,10 +9,10 @@\n //int整数windows4个字节（-2147483648～2147483647）\r\n int b = 100;\r\n printf(\"%d\\n\",b);\r\n //1ong长整数windows4个字节（-2147483648~2147483647）\r\n-long c=10009999999999999999L;\r\n-long c1 = 10009999999999999999L;\r\n+long c=1000999999L;\r\n+long c1 = 10009999999999999999LL;\r\n \r\n printf(\"%ld\\n\",c);\r\n printf(\"%ld\\n\",c1);\r\n \r\n"
+                },
+                {
+                    "date": 1761181552154,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n int b = 100;\r\n printf(\"%d\\n\",b);\r\n //1ong长整数windows4个字节（-2147483648~2147483647）\r\n long c=1000999999L;\r\n-long c1 = 10009999999999999999LL;\r\n+long long c1 = 10009999999999999999LL;\r\n \r\n printf(\"%ld\\n\",c);\r\n printf(\"%ld\\n\",c1);\r\n \r\n"
+                },
+                {
+                    "date": 1761181566500,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n int b = 100;\r\n printf(\"%d\\n\",b);\r\n //1ong长整数windows4个字节（-2147483648~2147483647）\r\n long c=1000999999L;\r\n-long long c1 = 10009999999999999999LL;\r\n+long long c1 = 1000999999999999LL;\r\n \r\n printf(\"%ld\\n\",c);\r\n printf(\"%ld\\n\",c1);\r\n \r\n"
+                },
+                {
+                    "date": 1761183037331,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,8 +14,9 @@\n long long c1 = 1000999999999999LL;\r\n \r\n printf(\"%ld\\n\",c);\r\n printf(\"%ld\\n\",c1);\r\n+0\r\n \r\n \r\n \r\n //2.利用sizeof测量每一种数据类型占用多少字节？\r\n"
+                },
+                {
+                    "date": 1761183500306,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,12 +14,13 @@\n long long c1 = 1000999999999999LL;\r\n \r\n printf(\"%ld\\n\",c);\r\n printf(\"%ld\\n\",c1);\r\n-0\r\n \r\n \r\n-\r\n //2.利用sizeof测量每一种数据类型占用多少字节？\r\n \r\n+printf(\"sizeof short = %zu\\n\",sizeof(short));\r\n \r\n+\r\n+\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761183509047,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,9 +13,9 @@\n long c=1000999999L;\r\n long long c1 = 1000999999999999LL;\r\n \r\n printf(\"%ld\\n\",c);\r\n-printf(\"%ld\\n\",c1);\r\n+printf(\"%lld\\n\",c1);\r\n \r\n \r\n //2.利用sizeof测量每一种数据类型占用多少字节？\r\n \r\n"
+                }
+            ],
+            "date": 1761129464986,
+            "name": "Commit-0",
+            "content": "\r\n\r\n\r\n//short短整型windows2个字节（-32768~32767)\r\nshort a =10;\r\nprintf(\"%d\\n\",a);\r\n//int整数windows4个字节（-2147483648～2147483647）\r\nint b=100;\r\nprintf(\"%d\\n\",b);\r\n//1ong长整数windows4个字节（-2147483648~2147483647）\r\nIILinux32位4个字节64位8位\r\nlong c=10eeL|\r\n//2.利用sizeof测量每一种数据类型占用多少字节？"
+        }
+    ]
+}

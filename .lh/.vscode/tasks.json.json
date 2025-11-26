@@ -1,0 +1,22 @@
+{
+    "sourceFile": ".vscode/tasks.json",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1760862735587,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1760862878924,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n                 \"${file}\",\n                 \"-o\",\n                 \"${fileDirname}\\\\${fileBasenameNoExtension}.exe\",\n                 \"-finput-charset=UTF-8\",  // 新增：告诉gcc，我的源代码是UTF-8编码\n-                \"-fexec-charset=GBK\"      // 新增：告诉gcc，请把程序内部的字符串编码成GBK\n+                // \"-fexec-charset=GBK\"      // 新增：告诉gcc，请把程序内部的字符串编码成GBK\n             ],\n             \"options\": {\n                 \"cwd\": \"${fileDirname}\"\n             },\n"
+                }
+            ],
+            "date": 1760862735587,
+            "name": "Commit-0",
+            "content": "{\n    \"tasks\": [\n        {\n            \"type\": \"cppbuild\",\n            \"label\": \"C/C++: gcc.exe 生成活动文件\",\n            \"command\": \"C:\\\\mingw64\\\\bin\\\\gcc.exe\",\n            \"args\": [\n                \"-fdiagnostics-color=always\",\n                \"-g\",\n                \"${file}\",\n                \"-o\",\n                \"${fileDirname}\\\\${fileBasenameNoExtension}.exe\",\n                \"-finput-charset=UTF-8\",  // 新增：告诉gcc，我的源代码是UTF-8编码\n                \"-fexec-charset=GBK\"      // 新增：告诉gcc，请把程序内部的字符串编码成GBK\n            ],\n            \"options\": {\n                \"cwd\": \"${fileDirname}\"\n            },\n            \"problemMatcher\": [\n                \"$gcc\"\n            ],\n            \"group\": {\n                \"kind\": \"build\",\n                \"isDefault\": true\n            },\n            \"detail\": \"调试器生成的任务。\"\n        }\n    ],\n    \"version\": \"2.0.0\"\n}"
+        }
+    ]
+}

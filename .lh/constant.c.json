@@ -1,0 +1,114 @@
+{
+    "sourceFile": "constant.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 24,
+            "patches": [
+                {
+                    "date": 1760860824687,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1760861264397,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,7 +8,8 @@\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n \r\n     system(\"pause\"); // 问题一：必须放在 return 之前？\r\n+    //how to pause the output window\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760861319705,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,8 @@\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n \r\n     system(\"pause\"); // 问题一：必须放在 return 之前？\r\n-    //how to pause the output window\r\n+    //how to pause the output window22\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760861613300,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,8 +6,9 @@\n     printf(\"%d\\n\", 114514);\r\n     printf(\"%f\\n\", 19.8199);\r\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n+    printf(\"%s is a good boy,%s scored %d in the exam.\\n\", \"Tom\", 100);\r\n \r\n     system(\"pause\"); // 问题一：必须放在 return 之前？\r\n     //how to pause the output window22\r\n \r\n"
+                },
+                {
+                    "date": 1760862445357,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,13 +2,16 @@\n #include <stdlib.h>\r\n \r\n int main()\r\n {\r\n+    char *thatgoodone = \"Tom\";\r\n+    char thatscore = 100;\r\n+    \r\n     printf(\"%d\\n\", 114514);\r\n     printf(\"%f\\n\", 19.8199);\r\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n-    printf(\"%s is a good boy,%s scored %d in the exam.\\n\", \"Tom\", 100);\r\n+    printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n \r\n     system(\"pause\"); // 问题一：必须放在 return 之前？\r\n     //how to pause the output window22\r\n \r\n"
+                },
+                {
+                    "date": 1760863244229,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,10 +9,13 @@\n     printf(\"%d\\n\", 114514);\r\n     printf(\"%f\\n\", 19.8199);\r\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n+    \r\n     printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n \r\n+    printf(\"%f\\n\",3/2)\r\n+\r\n     system(\"pause\"); // 问题一：必须放在 return 之前？\r\n     //how to pause the output window22\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1760863277597,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n     \r\n     printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n \r\n-    printf(\"%f\\n\",3/2)\r\n+    printf(\"%f\\n\",3/2); // 问题四：3/2 是整数除法，结果为1，强制转换为浮点数输出为1.000000\r\n \r\n     system(\"pause\"); // 问题一：必须放在 return 之前？\r\n     //how to pause the output window22\r\n \r\n"
+                },
+                {
+                    "date": 1760863423880,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,10 @@\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n     \r\n     printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n \r\n-    printf(\"%f\\n\",3/2); // 问题四：3/2 是整数除法，结果为1，强制转换为浮点数输出为1.000000\r\n+    //如何才能让1/7输出小数？\r\n+    printf(\"%f\\n\",1.0/7.0); // 问题四：必须把1和7写成1.0和7.0？\r\n \r\n     system(\"pause\"); // 问题一：必须放在 return 之前？\r\n     //how to pause the output window22\r\n \r\n"
+                },
+                {
+                    "date": 1760872056835,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,12 +12,15 @@\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n     \r\n     printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n \r\n-    //如何才能让1/7输出小数？\r\n-    printf(\"%f\\n\",1.0/7.0); // 问题四：必须把1和7写成1.0和7.0？\r\n+    // //如何才能让1/7输出小数？\r\n+    // printf(\"%f\\n\",1.0/7.0); // 问题四：必须把1和7写成1.0和7.0？\r\n+    // //如何才能让1/7输出小数并控制输出小数位数为23位？\r\n+    // printf(\"%f\\n\",1); \r\n \r\n-    system(\"pause\"); // 问题一：必须放在 return 之前？\r\n-    //how to pause the output window22\r\n+    printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n \r\n+    system(\"pause\");\r\n+\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760872106950,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,8 +19,10 @@\n     // printf(\"%f\\n\",1); \r\n \r\n     printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n \r\n+    printf(\"\\n\")\r\n+\r\n     system(\"pause\");\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760872117651,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n     // printf(\"%f\\n\",1); \r\n \r\n     printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n \r\n-    printf(\"\\n\")\r\n+    printf(\" \\n\")\r\n \r\n     system(\"pause\");\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1760872124858,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n     // printf(\"%f\\n\",1); \r\n \r\n     printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n \r\n-    printf(\" \\n\")\r\n+    printf(\" \\n \")\r\n \r\n     system(\"pause\");\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1760872136606,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,28 @@\n+#include <stdio.h>\r\n+#include <stdlib.h>\r\n+\r\n+int main()\r\n+{\r\n+    char *thatgoodone = \"Tom\";\r\n+    char thatscore = 100;\r\n+    \r\n+    printf(\"%d\\n\", 114514);\r\n+    printf(\"%f\\n\", 19.8199);\r\n+    printf(\"%c\\n\", 'S');\r\n+    printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n+    \r\n+    printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n+\r\n+    // //如何才能让1/7输出小数？\r\n+    // printf(\"%f\\n\",1.0/7.0); // 问题四：必须把1和7写成1.0和7.0？\r\n+    // //如何才能让1/7输出小数并控制输出小数位数为23位？\r\n+    // printf(\"%f\\n\",1); \r\n+\r\n+    printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n+\r\n+    printf(\" .\\n \")\r\n+\r\n+    system(\"pause\");\r\n+\r\n+    return 0;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760872160295,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,38 +19,10 @@\n     // printf(\"%f\\n\",1); \r\n \r\n     printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n \r\n-    printf(\" .\\n \")\r\n+    printf(\"\\n\");\r\n \r\n     system(\"pause\");\r\n \r\n     return 0;\r\n-}\n-#include <stdio.h>\r\n-#include <stdlib.h>\r\n-\r\n-int main()\r\n-{\r\n-    char *thatgoodone = \"Tom\";\r\n-    char thatscore = 100;\r\n-    \r\n-    printf(\"%d\\n\", 114514);\r\n-    printf(\"%f\\n\", 19.8199);\r\n-    printf(\"%c\\n\", 'S');\r\n-    printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n-    \r\n-    printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n-\r\n-    // //如何才能让1/7输出小数？\r\n-    // printf(\"%f\\n\",1.0/7.0); // 问题四：必须把1和7写成1.0和7.0？\r\n-    // //如何才能让1/7输出小数并控制输出小数位数为23位？\r\n-    // printf(\"%f\\n\",1); \r\n-\r\n-    printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n-\r\n-    printf(\" \\n \")\r\n-\r\n-    system(\"pause\");\r\n-\r\n-    return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760877663460,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -20,9 +20,22 @@\n \r\n     printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n \r\n     printf(\"\\n\");\r\n+    int cat = 10;\r\n+    int dog = 20;\r\n+    printf(\"cat + dog = %d\\n\", cat + dog);\r\n+    int ero = cat - dog;\r\n+    printf(\"cat - dog = %d\\n\", ero);\r\n \r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n     system(\"pause\");\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760877963263,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -24,9 +24,9 @@\n     int cat = 10;\r\n     int dog = 20;\r\n     printf(\"cat + dog = %d\\n\", cat + dog);\r\n     int ero = cat - dog;\r\n-    printf(\"cat - dog = %d\\n\", ero);\r\n+    printf(\"cat - dog = ero = %d\\n\", ero);\r\n \r\n \r\n \r\n \r\n"
+                },
+                {
+                    "date": 1761094197585,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -26,16 +26,18 @@\n     printf(\"cat + dog = %d\\n\", cat + dog);\r\n     int ero = cat - dog;\r\n     printf(\"cat - dog = ero = %d\\n\", ero);\r\n \r\n+    printf(\"Let me do it for you\\n\");\r\n \r\n \r\n \r\n \r\n \r\n \r\n \r\n \r\n+\r\n     system(\"pause\");\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761094228972,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -28,16 +28,16 @@\n     printf(\"cat - dog = ero = %d\\n\", ero);\r\n \r\n     printf(\"Let me do it for you\\n\");\r\n \r\n+a\r\n \r\n \r\n \r\n \r\n \r\n \r\n \r\n-\r\n     system(\"pause\");\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761094242834,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -26,9 +26,9 @@\n     printf(\"cat + dog = %d\\n\", cat + dog);\r\n     int ero = cat - dog;\r\n     printf(\"cat - dog = ero = %d\\n\", ero);\r\n \r\n-    printf(\"Let me do it for you\\n\");\r\n+    printf(\"Let me do it for you???\\n\");\r\n \r\n a\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1761094327904,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -28,16 +28,16 @@\n     printf(\"cat - dog = ero = %d\\n\", ero);\r\n \r\n     printf(\"Let me do it for you???\\n\");\r\n \r\n-a\r\n \r\n \r\n \r\n \r\n \r\n \r\n \r\n+\r\n     system(\"pause\");\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761094457645,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n     char *thatgoodone = \"Tom\";\r\n     char thatscore = 100;\r\n     \r\n     printf(\"%d\\n\", 114514);\r\n-    printf(\"%f\\n\", 19.8199);\r\n+    printf(\"%f\\n\", 19.8E10);\r\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n     \r\n     printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n"
+                },
+                {
+                    "date": 1761094484178,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,8 +7,9 @@\n     char thatscore = 100;\r\n     \r\n     printf(\"%d\\n\", 114514);\r\n     printf(\"%f\\n\", 19.8E10);\r\n+    printf(\"%f\\n\", 19.8E-10);\r\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n     \r\n     printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n"
+                },
+                {
+                    "date": 1761094648660,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,10 +6,14 @@\n     char *thatgoodone = \"Tom\";\r\n     char thatscore = 100;\r\n     \r\n     printf(\"%d\\n\", 114514);\r\n-    printf(\"%f\\n\", 19.8E10);\r\n+    printf(\"%.15f\\n\", 19.8E10);\r\n     printf(\"%f\\n\", 19.8E-10);\r\n+\r\n+    printf(\"%.15f\\n\", 1/7);\r\n+\r\n+\r\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n     \r\n     printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n"
+                },
+                {
+                    "date": 1761095328150,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,11 @@\n     printf(\"%d\\n\", 114514);\r\n     printf(\"%.15f\\n\", 19.8E10);\r\n     printf(\"%f\\n\", 19.8E-10);\r\n \r\n-    printf(\"%.15f\\n\", 1/7);\r\n+    printf(\"%.15f\\n\", 1.0/7);\r\n+    printf(\"%.15f\\n\", (double)1.0/7);\r\n+    printf(\"%.15f\\n\", (double)1/7);\r\n \r\n \r\n     printf(\"%c\\n\", 'S');\r\n     printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n"
+                },
+                {
+                    "date": 1761095363306,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,54 @@\n+#include <stdio.h>\r\n+#include <stdlib.h>\r\n+\r\n+int main()\r\n+{\r\n+    char *thatgoodone = \"Tom\";\r\n+    char thatscore = 100;\r\n+    \r\n+    printf(\"%d\\n\", 114514);\r\n+    printf(\"%.15f\\n\", 19.8E10);\r\n+    printf(\"%f\\n\", 19.8E-10);\r\n+\r\n+    printf(\"%.15f\\n\", 1.0/7);\r\n+    printf(\"%.15f\\n\", (double)1.0/7);\r\n+    printf(\"%.15f\\n\", (double)1/7);\r\n+\r\n+    printf(\"%.19f\\n\", 1.0/7);\r\n+    printf(\"%.19f\\n\", (double)1.0/7);\r\n+    printf(\"%.19f\\n\", (double)1/7);\r\n+\r\n+\r\n+    printf(\"%c\\n\", 'S');\r\n+    printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n+    \r\n+    printf(\"%s is a good boy,%s scored %d in the exam.\\n\",thatgoodone,thatgoodone , thatscore); // 问题三：变量 thatsocre 未定义\r\n+\r\n+    // //如何才能让1/7输出小数？\r\n+    // printf(\"%f\\n\",1.0/7.0); // 问题四：必须把1和7写成1.0和7.0？\r\n+    // //如何才能让1/7输出小数并控制输出小数位数为23位？\r\n+    // printf(\"%f\\n\",1); \r\n+\r\n+    printf(\"my favorite game is %s\\n\", \"MineCraft\");\r\n+\r\n+    printf(\"\\n\");\r\n+    int cat = 10;\r\n+    int dog = 20;\r\n+    printf(\"cat + dog = %d\\n\", cat + dog);\r\n+    int ero = cat - dog;\r\n+    printf(\"cat - dog = ero = %d\\n\", ero);\r\n+\r\n+    printf(\"Let me do it for you???\\n\");\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+    system(\"pause\");\r\n+\r\n+    return 0;\r\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1760860824687,
+            "name": "Commit-0",
+            "content": "#include <stdio.h>\r\n#include <stdlib.h>\r\n\r\nint main()\r\n{\r\n    printf(\"%d\\n\", 114514);\r\n    printf(\"%f\\n\", 19.8199);\r\n    printf(\"%c\\n\", 'S');\r\n    printf(\"%s\\n\", \"我是你爹\"); // 问题二：必须用小写 %s\r\n\r\n    system(\"pause\"); // 问题一：必须放在 return 之前？\r\n\r\n    return 0;\r\n}"
+        }
+    ]
+}

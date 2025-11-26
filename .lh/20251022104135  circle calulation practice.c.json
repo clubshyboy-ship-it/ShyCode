@@ -1,0 +1,22 @@
+{
+    "sourceFile": "20251022104135  circle calulation practice.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1761102341441,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761102553448,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,26 @@\n+#include<stdio.h>\r\n+\r\n+int main()\r\n+{\r\n+    //定义区域\r\n+    const double p = 3.14115926;\r\n+    int r;\r\n+    double peri;\r\n+    double area;\r\n+\r\n+    //提示与接受外部输入\r\n+    printf(\"input the radius of circle:\" );\r\n+    scanf(\"%d\", &r);\r\n+   //内部计算部分\r\n+    peri = 2*p*r;\r\n+    area = p*r*r;\r\n+    // 输出结果\r\n+    printf(\"圆的面积为%.4f\",area);\r\n+    printf(\"\\n圆的周长为%.4f\",peri);\r\n+\r\n+//结束程序\r\n+    return 0;\r\n+}\r\n+\r\n+\r\n+\r\n"
+                }
+            ],
+            "date": 1761102341441,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main()\r\n{\r\n    const double p = 3.14115926;\r\n    int r;\r\n    double peri;\r\n    double area;\r\n\r\n    printf(\"input the radius of circle:\" );\r\n    scanf(\"%d\", &r);\r\n\r\n    peri = 2*p*r;\r\n    area = p*r*r;\r\n\r\n    printf(\"圆的面积为%.4f\",area);\r\n    printf(\"\\n圆的周长为%.4f\",peri);\r\n\r\n\r\n    return 0;\r\n}\r\n\r\n\r\n\r\n  //define 4 variables  "
+        }
+    ]
+}

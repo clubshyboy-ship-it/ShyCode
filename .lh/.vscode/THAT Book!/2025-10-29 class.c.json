@@ -1,0 +1,38 @@
+{
+    "sourceFile": ".vscode/THAT Book!/2025-10-29 class.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 5,
+            "patches": [
+                {
+                    "date": 1761707199020,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761707384611,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,18 +1,18 @@\n #include<stdint.h>\r\n int main()\r\n {\r\n     int input;\r\n-    printf(\"input a XXX number\");\r\n+    printf(\"input a XXX number\\n\");\r\n     scanf(\"%d\",&input);\r\n \r\n         int XXX = input/100;\r\n-        int XX = XX/10;\r\n-        int X = X%10;\r\n+        int XX = (XXX%100)/10;\r\n+        int X = (XXX%10)%10;\r\n \r\n-            printf(\"X__ is %d\",XXX);\r\n-            printf(\"_X_ is %d\",XX);\r\n-            printf(\"_X_ is %d\",X);\r\n+            printf(\"X__ is %d\\n\",XXX);\r\n+            printf(\"_X_ is %d\\n\",XX);\r\n+            printf(\"_X_ is %d\\n\",X);\r\n \r\n     return 0;\r\n \r\n             \r\n"
+                },
+                {
+                    "date": 1761707547765,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,10 +5,10 @@\n     printf(\"input a XXX number\\n\");\r\n     scanf(\"%d\",&input);\r\n \r\n         int XXX = input/100;\r\n-        int XX = (XXX%100)/10;\r\n-        int X = (XXX%10)%10;\r\n+        int XX = (input%100)/10;\r\n+        int X = (input%10)%10;\r\n \r\n             printf(\"X__ is %d\\n\",XXX);\r\n             printf(\"_X_ is %d\\n\",XX);\r\n             printf(\"_X_ is %d\\n\",X);\r\n"
+                },
+                {
+                    "date": 1761708314742,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,12 +14,6 @@\n             printf(\"_X_ is %d\\n\",X);\r\n \r\n     return 0;\r\n \r\n-            \r\n \r\n-\r\n-\r\n-\r\n-\r\n-\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761709433456,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,21 @@\n+#include<stdint.h>\r\n+int main()\r\n+{\r\n+    int input;\r\n+    printf(\"input a XXX number\\n\");\r\n+    scanf(\"%d\",&input);\r\n+\r\n+        int XXX = input/100;\r\n+        int XX = (input%100)/10;\r\n+        int X = (input%10)%10;\r\n+\r\n+            // printf(\"X__ is %d\\n\",XXX);\r\n+            // printf(\"_X_ is %d\\n\",XX);\r\n+            // printf(\"_X_ is %d\\n\",X);\r\n+\r\n+            printf(\"X__ is %d\\t_X_ is %d\\t_X_ is %d\\t\",XXX,XX,X);\r\n+\r\n+    return 0;\r\n+\r\n+\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761709535961,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-#include<stdint.h>\r\n+#include<stdio.h>\r\n int main()\r\n {\r\n     int input;\r\n     printf(\"input a XXX number\\n\");\r\n@@ -17,24 +17,5 @@\n \r\n     return 0;\r\n \r\n \r\n-}\n-#include<stdint.h>\r\n-int main()\r\n-{\r\n-    int input;\r\n-    printf(\"input a XXX number\\n\");\r\n-    scanf(\"%d\",&input);\r\n-\r\n-        int XXX = input/100;\r\n-        int XX = (input%100)/10;\r\n-        int X = (input%10)%10;\r\n-\r\n-            printf(\"X__ is %d\\n\",XXX);\r\n-            printf(\"_X_ is %d\\n\",XX);\r\n-            printf(\"_X_ is %d\\n\",X);\r\n-\r\n-    return 0;\r\n-\r\n-\r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1761707199019,
+            "name": "Commit-0",
+            "content": "#include<stdint.h>\r\nint main()\r\n{\r\n    int input;\r\n    printf(\"input a XXX number\");\r\n    scanf(\"%d\",&input);\r\n\r\n        int XXX = input/100;\r\n        int XX = XX/10;\r\n        int X = X%10;\r\n\r\n            printf(\"X__ is %d\",XXX);\r\n            printf(\"_X_ is %d\",XX);\r\n            printf(\"_X_ is %d\",X);\r\n\r\n    return 0;\r\n\r\n            \r\n\r\n\r\n\r\n\r\n\r\n\r\n}"
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "sourceFile": ".vscode/guangke practice/page43 2.(12) work.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 11,
+            "patches": [
+                {
+                    "date": 1761889415635,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761889584096,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,18 +7,11 @@\n \r\n     int extract_hours = mins/60;\r\n     int extract_mins = mins%60/60;\r\n \r\n-    printf(\"%d: %d\",extract_hours,extract_mins);\r\n+    printf(\"%d\",extract_hours);\r\n+    printf(\"%d\",extract_mins);\r\n \r\n+    printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761889666774,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,12 +5,18 @@\n     printf(\"INPUTTTTT YOUR min(in xxx mins format)\");\r\n     scanf(\"%d\",&mins);\r\n \r\n     int extract_hours = mins/60;\r\n+\r\n+\r\n+    int extract_minsooooo = mins%60;\r\n+\r\n+    \r\n     int extract_mins = mins%60/60;\r\n \r\n     printf(\"%d\",extract_hours);\r\n     printf(\"%d\",extract_mins);\r\n+    printf(\"%d\",extract_minsooooo);\r\n \r\n     printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761889754196,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,13 +9,13 @@\n \r\n \r\n     int extract_minsooooo = mins%60;\r\n \r\n-    \r\n+\r\n     int extract_mins = mins%60/60;\r\n \r\n-    printf(\"%d\",extract_hours);\r\n-    printf(\"%d\",extract_mins);\r\n+    printf(\"%d\",extract_hours \\t);\r\n+    printf(\"%d\",extract_mins \\t);\r\n     printf(\"%d\",extract_minsooooo);\r\n \r\n     printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n"
+                },
+                {
+                    "date": 1761889870007,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,10 @@\n \r\n \r\n     int extract_mins = mins%60/60;\r\n \r\n-    printf(\"%d\",extract_hours \\t);\r\n-    printf(\"%d\",extract_mins \\t);\r\n+    printf(\"%d\",extract_hours \\n);\r\n+    printf(\"%d\",extract_mins \\n);\r\n     printf(\"%d\",extract_minsooooo);\r\n \r\n     printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n"
+                },
+                {
+                    "date": 1761890011941,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,10 @@\n \r\n \r\n     int extract_mins = mins%60/60;\r\n \r\n-    printf(\"%d\",extract_hours \\n);\r\n-    printf(\"%d\",extract_mins \\n);\r\n+    printf(\"%d\\n\",extract_hours );\r\n+    printf(\"%d\\n\",extract_mins );\r\n     printf(\"%d\",extract_minsooooo);\r\n \r\n     printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n"
+                },
+                {
+                    "date": 1761890028061,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n #include<stdio.h>\r\n int main()\r\n {\r\n     int mins;\r\n-    printf(\"INPUTTTTT YOUR min(in xxx mins format)\");\r\n+    printf(\"INPUTTTTT YOUR min(in xxx mins format)\\n\");\r\n     scanf(\"%d\",&mins);\r\n \r\n     int extract_hours = mins/60;\r\n \r\n@@ -14,9 +14,9 @@\n     int extract_mins = mins%60/60;\r\n \r\n     printf(\"%d\\n\",extract_hours );\r\n     printf(\"%d\\n\",extract_mins );\r\n-    printf(\"%d\",extract_minsooooo);\r\n+    printf(\"%d\\n\",extract_minsooooo);\r\n \r\n     printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n     return 0;\r\n"
+                },
+                {
+                    "date": 1761890124155,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,8 +2,11 @@\n int main()\r\n {\r\n     int mins;\r\n     printf(\"INPUTTTTT YOUR min(in xxx mins format)\\n\");\r\n+\r\n+    printf(\"-----------------------------------------------\\n\");\r\n+    \r\n     scanf(\"%d\",&mins);\r\n \r\n     int extract_hours = mins/60;\r\n \r\n@@ -16,8 +19,10 @@\n     printf(\"%d\\n\",extract_hours );\r\n     printf(\"%d\\n\",extract_mins );\r\n     printf(\"%d\\n\",extract_minsooooo);\r\n \r\n+    printf(\"-----------------------------------------------\\n\");\r\n+\r\n     printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761890161158,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,11 +3,11 @@\n {\r\n     int mins;\r\n     printf(\"INPUTTTTT YOUR min(in xxx mins format)\\n\");\r\n \r\n+\r\n+    scanf(\"%d\",&mins);\r\n     printf(\"-----------------------------------------------\\n\");\r\n-    \r\n-    scanf(\"%d\",&mins);\r\n \r\n     int extract_hours = mins/60;\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1761890341929,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n \r\n     int extract_hours = mins/60;\r\n \r\n \r\n-    int extract_minsooooo = mins%60;\r\n+    int extract_minsooooo = mins%60;//这个为什么总是得到0？？？？\r\n \r\n \r\n     int extract_mins = mins%60/60;\r\n \r\n"
+                },
+                {
+                    "date": 1761890810441,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,9 +13,9 @@\n \r\n     int extract_minsooooo = mins%60;//这个为什么总是得到0？？？？\r\n \r\n \r\n-    int extract_mins = mins%60/60;\r\n+    int extract_mins = mins%60;\r\n \r\n     printf(\"%d\\n\",extract_hours );\r\n     printf(\"%d\\n\",extract_mins );\r\n     printf(\"%d\\n\",extract_minsooooo);\r\n"
+                },
+                {
+                    "date": 1761890838315,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,18 +9,12 @@\n     printf(\"-----------------------------------------------\\n\");\r\n \r\n     int extract_hours = mins/60;\r\n \r\n-\r\n-    int extract_minsooooo = mins%60;//这个为什么总是得到0？？？？\r\n-\r\n-\r\n     int extract_mins = mins%60;\r\n \r\n     printf(\"%d\\n\",extract_hours );\r\n     printf(\"%d\\n\",extract_mins );\r\n-    printf(\"%d\\n\",extract_minsooooo);\r\n-\r\n     printf(\"-----------------------------------------------\\n\");\r\n \r\n     printf(\"%dhours %dmins\",extract_hours,extract_mins);\r\n \r\n"
+                }
+            ],
+            "date": 1761889415635,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main()\r\n{\r\n    int mins;\r\n    printf(\"INPUTTTTT YOUR min(in xxx mins format)\");\r\n    scanf(\"%d\",&mins);\r\n\r\n    int extract_hours = mins/60;\r\n    int extract_mins = mins%60/60;\r\n\r\n    printf(\"%d: %d\",extract_hours,extract_mins);\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n    return 0;\r\n}"
+        }
+    ]
+}

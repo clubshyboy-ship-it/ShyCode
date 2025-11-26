@@ -1,0 +1,30 @@
+{
+    "sourceFile": ".vscode/THAT Book!/page 8.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1761449008024,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761449367265,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,14 @@\n-#include<\n\\ No newline at end of file\n+#include<stdio.h>\r\n+int  main()\r\n+{\r\n+    signed int a,b,c,d,e,f;\r\n+    a = 1;\r\n+    b = 2;\r\n+    c = 88;\r\n+    d = 32;\r\n+    e = 3300;\r\n+    f = 54321;\r\n+\r\n+    // printf(\"%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n\",a,b,c,d,e);\r\n+    printf(\"%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n\",a,b,c,d,e,f);\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761449521697,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,14 @@\n+#include<stdio.h>\r\n+int  main()\r\n+{\r\n+    signed int a,b,c,d,e,f;\r\n+    a = 1;\r\n+    b = 2;\r\n+    c = 88;\r\n+    d = 32;\r\n+    e = 3300;\r\n+    f = 54321;\r\n+\r\n+    // printf(\"%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n\",a,b,c,d,e);\r\n+    printf(\"%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n\",a,b,c,d,e,f);\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761449663357,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,13 @@\n #include<stdio.h>\r\n int  main()\r\n {\r\n-    signed int a,b,c,d,e,f;\r\n+    signed int a;\r\n+    signed short int b;\r\n+    signed long int c;\r\n+    unsigned int d;\r\n+    unsigned short int e;\r\n+    unsigned long int f;\r\n     a = 1;\r\n     b = 2;\r\n     c = 88;\r\n     d = 32;\r\n@@ -10,19 +15,5 @@\n     f = 54321;\r\n \r\n     // printf(\"%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n\",a,b,c,d,e);\r\n     printf(\"%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n\",a,b,c,d,e,f);\r\n-}\n-#include<stdio.h>\r\n-int  main()\r\n-{\r\n-    signed int a,b,c,d,e,f;\r\n-    a = 1;\r\n-    b = 2;\r\n-    c = 88;\r\n-    d = 32;\r\n-    e = 3300;\r\n-    f = 54321;\r\n-\r\n-    // printf(\"%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n%4d\\n\",a,b,c,d,e);\r\n-    printf(\"%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n%04d\\n\",a,b,c,d,e,f);\r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1761449008024,
+            "name": "Commit-0",
+            "content": "#include<"
+        }
+    ]
+}

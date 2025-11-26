@@ -1,0 +1,110 @@
+{
+    "sourceFile": ".vscode/guangke practice/onclass/2025.11 26 6 pratices/004 output lesthan100 round divided by 4.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 23,
+            "patches": [
+                {
+                    "date": 1764127257869,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1764127269095,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4)\r\n-    printf(\"%d\",i);\r\n+    printf(\"%d\" ,i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764127281672,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4)\r\n-    printf(\"%d\" ,i);\r\n+    printf(\"%d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764127309762,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,10 +2,11 @@\n int main(){\r\n \r\n     int count = 0;\r\n \r\n-    for(int i=4;i<100;i+=4)\r\n+    for(int i=4;i<100;i+=4){\r\n     printf(\"%d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n+}\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764128120917,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%d  \",i);\r\n+    printf(\"02%d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128129382,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"02%d  \",i);\r\n+    printf(\"%d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128180914,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%d  \",i);\r\n+    printf(\"-2%d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128196688,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"-2%d  \",i);\r\n+    printf(\"%02d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128211634,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%02d  \",i);\r\n+    printf(\"%002d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128223344,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%002d  \",i);\r\n+    printf(\"%03d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128230756,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%03d  \",i);\r\n+    printf(\"%09d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128237411,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%09d  \",i);\r\n+    printf(\"%0111d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128251058,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%0111d  \",i);\r\n+    printf(\"%-02d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128265033,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%-02d  \",i);\r\n+    printf(\"%-2d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128282098,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,12 @@\n+#include<stdio.h>\r\n+int main(){\r\n+\r\n+    int count = 0;\r\n+\r\n+    for(int i=4;i<100;i+=4){\r\n+    printf(\"%#2d  \",i);\r\n+    if(++count %5 == 0){\r\n+        printf(\"\\n\");\r\n+    }\r\n+}\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764128318477,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,22 +3,10 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%#2d  \",i);\r\n+    printf(\"%2ld  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n-}\n-#include<stdio.h>\r\n-int main(){\r\n-\r\n-    int count = 0;\r\n-\r\n-    for(int i=4;i<100;i+=4){\r\n-    printf(\"%-2d  \",i);\r\n-    if(++count %5 == 0){\r\n-        printf(\"\\n\");\r\n-    }\r\n-}\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764128323570,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%2ld  \",i);\r\n+    printf(\"%ld  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128333083,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%ld  \",i);\r\n+    printf(\"%f  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128340400,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,12 @@\n+#include<stdio.h>\r\n+int main(){\r\n+\r\n+    int count = 0;\r\n+\r\n+    for(int i=4;i<100;i+=4){\r\n+    printf(\"%lf  \",i);\r\n+    if(++count %5 == 0){\r\n+        printf(\"\\n\");\r\n+    }\r\n+}\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764128351542,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,22 +3,10 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%lf  \",i);\r\n+    printf(\"%3d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n-}\n-#include<stdio.h>\r\n-int main(){\r\n-\r\n-    int count = 0;\r\n-\r\n-    for(int i=4;i<100;i+=4){\r\n-    printf(\"%f  \",i);\r\n-    if(++count %5 == 0){\r\n-        printf(\"\\n\");\r\n-    }\r\n-}\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1764128371255,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%3d  \",i);\r\n+    printf(\"%+3d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128377730,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%+3d  \",i);\r\n+    printf(\"%-3d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128385322,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%-3d  \",i);\r\n+    printf(\"%+03d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764128396199,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,9 +3,9 @@\n \r\n     int count = 0;\r\n \r\n     for(int i=4;i<100;i+=4){\r\n-    printf(\"%+03d  \",i);\r\n+    printf(\"%03d  \",i);\r\n     if(++count %5 == 0){\r\n         printf(\"\\n\");\r\n     }\r\n }\r\n"
+                }
+            ],
+            "date": 1764127257869,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\nint main(){\r\n\r\n    int count = 0;\r\n\r\n    for(int i=4;i<100;i+=4)\r\n    printf(\"%d\",i);\r\n    if(++count %5 == 0){\r\n        printf(\"\\n\");\r\n    }\r\n}"
+        }
+    ]
+}

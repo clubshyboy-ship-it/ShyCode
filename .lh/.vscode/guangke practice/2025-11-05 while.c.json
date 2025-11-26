@@ -1,0 +1,50 @@
+{
+    "sourceFile": ".vscode/guangke practice/2025-11-05 while.c",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 8,
+            "patches": [
+                {
+                    "date": 1762310696000,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1762310789964,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,21 +1,16 @@\n #include<stdio.h>\r\n \r\n int main()\r\n {\r\n-    int n;\r\n-    printf(\"INPUT YOUR NUMBER:\\n\");\r\n-    scanf(\"%d\",&n);\r\n-\r\n-    int sum = 0;\r\n-    int i = 1;\r\n-\r\n-    while(i <= n)\r\n+    int s,i;\r\n+    \r\n+    while(i <= 1000)\r\n     {\r\n-        sum = sum + i;\r\n-        i++;\r\n+        i = i++;\r\n+        s = s +i;\r\n     }\r\n \r\n-    printf(\"THE SUM IS: %d\\n\",sum);\r\n+    printf(\"THE SUM IS: %d\\n\",s);\r\n \r\n     return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1762310832078,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,8 +7,9 @@\n     while(i <= 1000)\r\n     {\r\n         i = i++;\r\n         s = s +i;\r\n+        printf(\"%d is loading...\\n\",i);\r\n     }\r\n \r\n     printf(\"THE SUM IS: %d\\n\",s);\r\n \r\n"
+                },
+                {
+                    "date": 1762310876573,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n     int s,i;\r\n     \r\n     while(i <= 1000)\r\n     {\r\n-        i = i++;\r\n+        i = i+1;\r\n         s = s +i;\r\n         printf(\"%d is loading...\\n\",i);\r\n     }\r\n \r\n"
+                },
+                {
+                    "date": 1762310988254,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n #include<stdio.h>\r\n+#include<windows.h>\r\n \r\n int main()\r\n {\r\n     int s,i;\r\n@@ -8,8 +9,9 @@\n     {\r\n         i = i+1;\r\n         s = s +i;\r\n         printf(\"%d is loading...\\n\",i);\r\n+        Sleep(50);//pause for 0.2s\r\n     }\r\n \r\n     printf(\"THE SUM IS: %d\\n\",s);\r\n \r\n"
+                },
+                {
+                    "date": 1762311031339,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,19 @@\n+#include<stdio.h>\r\n+#include<windows.h>\r\n+\r\n+int main()\r\n+{\r\n+    int s,i;\r\n+    \r\n+    while(i <= 1000)\r\n+    {\r\n+        i = i+1;\r\n+        s = s +i;\r\n+        printf(\"%d is loading...\\n\",i);\r\n+        Sleep(16);//pause for 0.2s\r\n+    }\r\n+\r\n+    printf(\"THE SUM IS: %d\\n\",s);\r\n+\r\n+    return 0;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1762311111108,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,31 +8,12 @@\n     while(i <= 1000)\r\n     {\r\n         i = i+1;\r\n         s = s +i;\r\n-        printf(\"%d is loading...\\n\",i);\r\n+        printf(\"%d is loading...curt_sum= %s\\n\",i,s);\r\n         Sleep(16);//pause for 0.2s\r\n     }\r\n \r\n     printf(\"THE SUM IS: %d\\n\",s);\r\n \r\n     return 0;\r\n-}\n-#include<stdio.h>\r\n-#include<windows.h>\r\n-\r\n-int main()\r\n-{\r\n-    int s,i;\r\n-    \r\n-    while(i <= 1000)\r\n-    {\r\n-        i = i+1;\r\n-        s = s +i;\r\n-        printf(\"%d is loading...\\n\",i);\r\n-        Sleep(50);//pause for 0.2s\r\n-    }\r\n-\r\n-    printf(\"THE SUM IS: %d\\n\",s);\r\n-\r\n-    return 0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1762311127511,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n     while(i <= 1000)\r\n     {\r\n         i = i+1;\r\n         s = s +i;\r\n-        printf(\"%d is loading...curt_sum= %s\\n\",i,s);\r\n+        printf(\"%d is loading...curt_sum= %d\\n\",i,s);\r\n         Sleep(16);//pause for 0.2s\r\n     }\r\n \r\n     printf(\"THE SUM IS: %d\\n\",s);\r\n"
+                },
+                {
+                    "date": 1762311349628,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n     {\r\n         i = i+1;\r\n         s = s +i;\r\n         printf(\"%d is loading...curt_sum= %d\\n\",i,s);\r\n-        Sleep(16);//pause for 0.2s\r\n+        Sleep(8);//pause for 0.2s\r\n     }\r\n \r\n     printf(\"THE SUM IS: %d\\n\",s);\r\n \r\n"
+                }
+            ],
+            "date": 1762310696000,
+            "name": "Commit-0",
+            "content": "#include<stdio.h>\r\n\r\nint main()\r\n{\r\n    int n;\r\n    printf(\"INPUT YOUR NUMBER:\\n\");\r\n    scanf(\"%d\",&n);\r\n\r\n    int sum = 0;\r\n    int i = 1;\r\n\r\n    while(i <= n)\r\n    {\r\n        sum = sum + i;\r\n        i++;\r\n    }\r\n\r\n    printf(\"THE SUM IS: %d\\n\",sum);\r\n\r\n    return 0;\r\n}"
+        }
+    ]
+}
