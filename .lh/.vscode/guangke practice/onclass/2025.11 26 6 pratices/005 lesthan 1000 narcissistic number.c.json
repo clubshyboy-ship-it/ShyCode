@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 4,
+            "activePatchIndex": 10,
             "patches": [
                 {
                     "date": 1764128829943,
@@ -24,6 +24,30 @@
                 {
                     "date": 1764129055312,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,16 +1,29 @@\n #include<stdio.h>\r\n #include<windows.h>\r\n int main(){\r\n     for(int i = 1;i<1000;i=i+1){\r\n+\r\n         int X__ = i/100;\r\n         int _X_ = i%100/10;\r\n         int __X = i%10;\r\n+\r\n         if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n             printf(\"%d\\n\",i);\r\n             Sleep(16);\r\n         }\r\n \r\n \r\n \r\n\\ No newline at end of file\n     }\r\n-}\n+}\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n"
+                },
+                {
+                    "date": 1764140190819,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -25,4 +25,5 @@\n \r\n \r\n \r\n \r\n+\r\n"
+                },
+                {
+                    "date": 1764141357404,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,8 +11,9 @@\n             printf(\"%d\\n\",i);\r\n             Sleep(16);\r\n         }\r\n \r\n+        \r\n \r\n \r\n     }\r\n }\r\n"
+                },
+                {
+                    "date": 1764141455411,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,8 +11,11 @@\n             printf(\"%d\\n\",i);\r\n             Sleep(16);\r\n         }\r\n \r\n+        are u\r\n+\r\n+\r\n         \r\n \r\n \r\n     }\r\n"
+                },
+                {
+                    "date": 1764141487614,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,29 @@\n+#include<stdio.h>\r\n+#include<windows.h>\r\n+int main(){\r\n+    for(int i = 1;i<1000;i=i+1){\r\n+\r\n+        int X__ = i/100;\r\n+        int _X_ = i%100/10;\r\n+        int __X = i%10;\r\n+\r\n+        if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n+            printf(\"%d\\n\",i);\r\n+            Sleep(16);\r\n+        }\r\n+\r\n+\r\n+\r\n+    }\r\n+}\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n"
+                },
+                {
+                    "date": 1764141624556,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,29 @@\n+#include<stdio.h>\r\n+#include<windows.h>\r\n+int main(){\r\n+    for(int i = 1;i<1000;i=i+1){\r\n+\r\n+        int X__ = i/100;\r\n+        int _X_ = i%100/10;\r\n+        int __X = i%10;\r\n+\r\n+        if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n+            printf(\"%d\\n\",i);\r\n+            Sleep(16);\r\n+        }werwe\r\n+\r\n+\r\n+\r\n+    }\r\n+}\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n+\r\n"
+                },
+                {
+                    "date": 1764141780844,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,41 +9,11 @@\n \r\n         if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n             printf(\"%d\\n\",i);\r\n             Sleep(16);\r\n-        }werwe\r\n-\r\n-\r\n-\r\n-    }\r\n-}\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-#include<stdio.h>\r\n-#include<windows.h>\r\n-int main(){\r\n-    for(int i = 1;i<1000;i=i+1){\r\n-\r\n-        int X__ = i/100;\r\n-        int _X_ = i%100/10;\r\n-        int __X = i%10;\r\n-\r\n-        if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n-            printf(\"%d\\n\",i);\r\n-            Sleep(16);\r\n         }\r\n \r\n \r\n-\r\n     }\r\n }\r\n \r\n \r\n@@ -55,37 +25,4 @@\n \r\n \r\n \r\n \r\n-#include<stdio.h>\r\n-#include<windows.h>\r\n-int main(){\r\n-    for(int i = 1;i<1000;i=i+1){\r\n-\r\n-        int X__ = i/100;\r\n-        int _X_ = i%100/10;\r\n-        int __X = i%10;\r\n-\r\n-        if(X__*X__*X__ + _X_*_X_*_X_ + __X*__X*__X == i){\r\n-            printf(\"%d\\n\",i);\r\n-            Sleep(16);\r\n-        }\r\n-\r\n-        are u\r\n-\r\n-\r\n-        \r\n-\r\n-\r\n-    }\r\n-}\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n-\r\n"
                 }
             ],
             "date": 1764128829943,
